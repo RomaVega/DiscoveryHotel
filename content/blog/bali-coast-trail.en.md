@@ -4,8 +4,8 @@ metaTitle: "Bali Coast Trail 2026: Race Guide & Where to Stay | Orlowsky Discove
 description: "Dates, distances, start times, entry fees and the weekend schedule for the Bali Coast Trail, 12–13 December 2026 in Candidasa, plus where to stay near the start."
 excerpt: "Race weekend in Candidasa, explained: the four distances and who each one suits, the schedule, getting here, December trail conditions, and staying a 10-minute walk from the start line."
 published: "2026-10-22"
-updated: "2026-11-05"
-factsChecked: "2026-11-05"
+updated: "2026-11-28"
+factsChecked: "2026-11-28"
 author: "the Orlowsky Discovery team in Candidasa"
 hero:
   src: /images/blog/blog-bali-coast-trail-temple-gate-agung.webp
@@ -154,7 +154,7 @@ The flagship distance starts in the dark. You follow the coast out of Candidasa,
 
 ### 30K: coast and hills
 
-A step towards ultra distance, mixing coastline with hill climbs past cliffs, rivers and rice fields. With 1,438 m of climbing it is a real mountain run, not a long road race on dirt.
+A step towards ultra distance, mixing coastline with hill climbs past cliffs, rivers and rice fields. With 1,438 m of climbing it is a real mountain run, not a long road race on dirt. There is one intermediate cut-off: water station 3 at km 23, seven hours after the start, which is 12:00.
 
 ### 15K: runnable, with a few sharp climbs
 
@@ -204,18 +204,68 @@ The 50K starts in full darkness, so you'll need a working headlamp with spare ba
 
 ## Mandatory gear
 
-Each distance will have its own list, and the organiser is still finalising them. As of 5 November 2026 **no list is published for any distance**: the [gear page](https://balicoasttrail.com/race-info/mandatory-gear) shows all four as "coming soon", the rules say the gear is listed on each distance's page, and those pages only link back to the gear page. The organiser's site carried a list for the **50K** in October and has since taken it down, so treat it as a preview rather than the final word:
+The organiser has now published a list for every distance on the [gear page](https://balicoasttrail.com/race-info/mandatory-gear). Mandatory items stay with you for the whole race, and there are random checks before the start and after the finish. Missing items mean a penalty. The rules count a personal cup among the mandatory gear wherever a distance's list includes one, which is every distance except the 7K.
 
-- [ ] a hydration system holding at least 1.5 litres
-- [ ] a headlamp with spare batteries
-- [ ] a survival blanket, at least 1.4 × 2 m
-- [ ] a whistle
-- [ ] a mobile phone with the race emergency number saved
-- [ ] a personal cup, because water stations will not hand out disposable cups
-- [ ] at least 400 kcal of food in reserve
-- [ ] your race bib, worn on the front and visible at all times
+### 50K
 
-The rules already name a personal cup as mandatory for everyone. There are random gear checks before the start and after the finish, and missing items can mean a penalty or disqualification. Check the [official gear page](https://balicoasttrail.com/race-info/mandatory-gear) for your own distance before you pack.
+- [ ] race bib
+- [ ] water or a flask, at least 1 litre
+- [ ] mobile phone
+- [ ] personal first-aid kit
+- [ ] the GPX track or a map on your watch or phone
+- [ ] money
+- [ ] energy food or bars
+- [ ] running pack, vest or belt
+- [ ] windproof or waterproof jacket, or a raincoat
+- [ ] whistle
+- [ ] foldable cup
+- [ ] emergency blanket
+- [ ] headlamp with spare batteries
+- [ ] foldable bowl or plate, with a spoon and fork
+
+### 30K
+
+- [ ] race bib
+- [ ] water or a flask, at least 1 litre
+- [ ] mobile phone
+- [ ] personal first-aid kit
+- [ ] the GPX track or a map
+- [ ] money
+- [ ] energy food or bars
+- [ ] running pack, vest or belt
+- [ ] windproof or waterproof jacket, or a raincoat
+- [ ] whistle
+- [ ] foldable cup
+- [ ] emergency blanket
+
+A headlamp is recommended rather than mandatory, but the 30K starts at 05:00, before sunrise.
+
+### 15K
+
+- [ ] race bib
+- [ ] water or a flask, at least 500 ml
+- [ ] mobile phone
+- [ ] personal first-aid kit
+- [ ] the GPX track or a map
+- [ ] money
+- [ ] energy food or bars
+- [ ] running pack, vest or belt
+- [ ] windproof or waterproof jacket, or a raincoat
+- [ ] whistle
+- [ ] foldable cup
+
+A headlamp is recommended here too, with the start at 05:00.
+
+### 7K
+
+- [ ] race bib
+- [ ] water or a flask, at least 250 ml
+- [ ] mobile phone
+- [ ] personal first-aid kit
+- [ ] the GPX track or a map
+- [ ] money
+
+On the 7K, energy food, a running pack, a jacket and a whistle are recommended rather than mandatory, and no cup is needed. For every distance the organiser also recommends trekking poles, a buff or mask, an ice bandana and sunglasses. The GPX tracks are not on the downloads page yet; until they are, each distance's page links its course map on Trace de Trail.
 
 ## After the finish: recovery in Candidasa
 
@@ -237,12 +287,11 @@ Supporters get a good weekend out of it too. The long races fill most of Saturda
 
 ## Before you book: what to double-check
 
-The race site is still filling in, and a few details are missing or disagree between pages. As of 5 November 2026:
+The race site is still filling in, and a few details are missing or disagree between pages. As of 28 November 2026:
 
 - **7K start time:** 05:30 on the 7K and home pages, 06:00 on the schedule (whose 09:00 cut-off is counted from 06:00).
 - **50K course details:** the drop bag at km 27 and the intermediate cut-offs are no longer on the 50K page.
 - **Race pack collection:** the schedule lists dates and times, but the venue details and what to bring are still marked "coming soon". So is the letter of authorisation for collecting someone else's pack.
-- **Gear:** no list is published for any distance.
 - **Downloads:** the race guide, GPX tracks, waiver and PAR-Q health questionnaire are all still "coming soon".
 
 We'll update this guide as the official pages fill in. For anything that affects your race, the [official site](https://balicoasttrail.com/) and the organiser's Instagram, [@balicoasttrail](https://www.instagram.com/balicoasttrail/), have the final word.
