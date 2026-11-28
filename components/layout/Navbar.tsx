@@ -277,19 +277,22 @@ export function Navbar({ alwaysVisible = false, scrollThreshold = 80, brandAfter
             </li>
           </ul>
 
-          {/* Mobile right side — hamburger absolute so brand stays centered */}
+          {/* Mobile right side — hamburger absolute so brand stays centered.
+              Over the hero it sits on a dark translucent disc: it used to be
+              thin white lines at 40% opacity, which vanished into the leaves
+              of the hero video (owner, Nov 2026). 44px tap target either way. */}
           <div className="lg:hidden absolute right-8 top-1/2 -translate-y-1/2">
             <button
               className={cn(
-                "p-2 -mr-2 focus-visible:ring-2 focus-visible:ring-brand-teal transition-all duration-300",
+                "flex size-11 items-center justify-center -mr-2.5 rounded-full focus-visible:ring-2 focus-visible:ring-brand-teal transition-[color,background-color,box-shadow] duration-300",
                 scrolled
-                  ? "text-charcoal opacity-100"
-                  : "text-white drop-shadow-[0_1px_3px_rgba(0,0,0,0.5)] opacity-40"
+                  ? "text-charcoal"
+                  : "text-white bg-black/35 backdrop-blur-sm shadow-[0_0_0_1px_rgba(255,255,255,0.35)]"
               )}
               aria-label="Open menu"
               onClick={() => setMenuOpen(true)}
             >
-              <Menu size={24} />
+              <Menu size={24} strokeWidth={2.25} />
             </button>
           </div>
         </nav>
