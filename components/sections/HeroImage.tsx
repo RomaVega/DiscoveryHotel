@@ -308,30 +308,34 @@ export function HeroImage({ hero }: HeroImageProps) {
             describes the place, so it takes the name's italic serif in normal
             case — the same voice as "Discovery Candidasa". Both lines used to
             be Inter caps like the location and read as one list with it (and
-            were hard-coded English, on /ru too). */}
+            were hard-coded English, on /ru too). "Cottages & Villas" is
+            Cormorant 700 italic at 24px, from the --font-serif-bold instance:
+            at 600 and 20px it was hard to read over the video, and 700 alone
+            barely shows at that size. */}
         <div className="mt-5 flex flex-col items-center gap-0.5 font-serif italic font-semibold tracking-[0.02em] text-white text-shadow-strong">
-          <p className="text-xl">{t(hero.tagline)}</p>
+          <p className="text-2xl font-[family-name:var(--font-serif-bold)] font-bold">{t(hero.tagline)}</p>
           <p className="text-lg">{t(hero.facilities)}</p>
         </div>
 
-        {/* CTA. The shared BookNowButton, not a bespoke ghost button: the
-            old one was white `font-light` 11px on `bg-black/15`, i.e. white
-            text on whatever the video happened to be showing. Measured against
-            the playing hero it ran between 1.32:1 and 2.66:1 — under half the
-            4.5:1 AA needs, and invisible over the bright frames. An opaque fill
-            makes the contrast independent of the frame behind it, and its white
-            keyline is the part built for floating over photography.
+        {/* CTA. The site's solid Book Now pill, one size up from the navbar's:
+            it is the page's main call to action. It was an outlined button on
+            a black/30 scrim until Nov 2026, kept quiet so the video showed
+            through; the owner wanted it to invite the click. The opaque fill
+            also makes the label's contrast independent of the frame behind it
+            (charcoal on the teal, 7.2:1+), and its white keyline is the part
+            built for floating over photography.
 
-            Positioning only is passed in. Centred in the gap between the
-            subtitle and the scroll arrow: the subtitle sits a fixed distance
-            from the viewport's midline and the arrow is pinned to the bottom,
-            so that gap's midpoint works out to 75% of viewport height plus a
-            constant — which holds at any height, unlike a fixed margin. The
-            constant depends on the title block's height, so it changes where
-            the block does: below 375px "Discovery Candidasa" takes two lines,
-            and from md and again from lg the type is larger. Measured Nov 2026, after the block
-            became name / HOTEL / stars / location; re-measure if it changes. */}
-        <BookNowButton location="hero" variant="ghost" className="absolute left-1/2 top-[calc(75%+82px)] min-[375px]:top-[calc(75%+68px)] md:top-[calc(75%+44px)] lg:top-[calc(75%+50px)] -translate-x-1/2 -translate-y-1/2 whitespace-nowrap" />
+            Positioning only, plus the size. Centred in the gap between the
+            text and the scroll arrow: the text sits a fixed distance from the
+            viewport's midline and the arrow is pinned to the bottom, so that
+            gap's midpoint works out to 75% of viewport height plus a constant,
+            which holds at any height, unlike a fixed margin. The constant
+            depends on the text block's height, so it changes where the block
+            does: below 375px "Discovery Candidasa" takes two lines, and from md
+            and again from lg the type is larger. Measured Nov 2026; re-measure
+            if the block changes. Below 360px (a 320x568 phone) the larger pill
+            left 3px above it, so it drops back to the standard size there. */}
+        <BookNowButton location="hero" className="absolute left-1/2 top-[calc(75%+84px)] min-[375px]:top-[calc(75%+70px)] md:top-[calc(75%+46px)] lg:top-[calc(75%+52px)] -translate-x-1/2 -translate-y-1/2 whitespace-nowrap px-10 py-3.5 text-base max-[359px]:px-8 max-[359px]:py-3 max-[359px]:text-sm" />
       </div>
 
       {/* Scroll indicator */}

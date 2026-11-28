@@ -37,16 +37,18 @@ const cormorant = Cormorant_Garamond({
   display: "swap",
 });
 
-// Cormorant Bold, for the Experiences photo tiles only (ExperienceTile): white
-// titles on photography need the extra weight to stay legible at 21px. A
-// separate instance rather than a fifth weight above, because that would add
-// 700 italic too and preload both on every page (~44 KB); this one is upright
-// only and not preloaded, so only the two pages that show the tiles fetch it.
+// Cormorant Bold: the Experiences photo tiles (ExperienceTile, upright) and the
+// home hero's "Cottages & Villas" (italic) — white on photography or video,
+// where 600 is too thin to read at ~20px. A separate instance rather than a
+// fifth weight above, because that instance is preloaded on every page and
+// this one is not (~44 KB for both styles): a browser fetches each face only
+// where it is used, so only the pages that show the tiles or the home hero
+// download it.
 const cormorantBold = Cormorant_Garamond({
   variable: "--font-serif-bold",
   subsets: ["latin"],
   weight: "700",
-  style: "normal",
+  style: ["normal", "italic"],
   display: "swap",
   preload: false,
 });
