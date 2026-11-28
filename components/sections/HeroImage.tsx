@@ -309,11 +309,11 @@ export function HeroImage({ hero }: HeroImageProps) {
             case — the same voice as "Discovery Candidasa". Both lines used to
             be Inter caps like the location and read as one list with it (and
             were hard-coded English, on /ru too). "Cottages & Villas" is
-            Cormorant 700 italic at 24px, from the --font-serif-bold instance:
+            Cormorant 700 italic at 26px, from the --font-serif-bold instance:
             at 600 and 20px it was hard to read over the video, and 700 alone
             barely shows at that size. */}
         <div className="mt-5 flex flex-col items-center gap-0.5 font-serif italic font-semibold tracking-[0.02em] text-white text-shadow-strong">
-          <p className="text-2xl font-[family-name:var(--font-serif-bold)] font-bold">{t(hero.tagline)}</p>
+          <p className="text-[1.625rem] leading-snug font-[family-name:var(--font-serif-bold)] font-bold">{t(hero.tagline)}</p>
           <p className="text-lg">{t(hero.facilities)}</p>
         </div>
 
