@@ -29,8 +29,10 @@ function BrandText({ onClick }: { onClick?: () => void }) {
       // Scales down instead of colliding with the absolutely-positioned logo and
       // hamburger: at high OS display scaling the CSS viewport gets narrow enough
       // that a fixed 17px wordmark runs under both. Capped at 17px from 500px up,
-      // so nothing changes on a normal phone or desktop.
-      className="block font-serif font-semibold text-black tracking-[0.06em] min-[400px]:tracking-widest uppercase leading-tight text-[clamp(0.6875rem,3.4vw,17px)] text-center"
+      // so nothing changes on a normal phone or desktop. Cormorant 700 (the
+      // --font-serif-bold instance): at 600 the small caps read thin (owner,
+      // Nov 2026).
+      className="block font-[family-name:var(--font-serif-bold)] font-bold text-black tracking-[0.06em] min-[400px]:tracking-widest uppercase leading-tight text-[clamp(0.6875rem,3.4vw,17px)] text-center"
       // The hotel's name is a proper noun. Without this, Edge's translator
       // renders it "Открытие Орловского" for Russian visitors.
       translate="no"
