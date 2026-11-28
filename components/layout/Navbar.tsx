@@ -278,21 +278,22 @@ export function Navbar({ alwaysVisible = false, scrollThreshold = 80, brandAfter
           </ul>
 
           {/* Mobile right side — hamburger absolute so brand stays centered.
-              Over the hero it sits on a dark translucent disc: it used to be
-              thin white lines at 40% opacity, which vanished into the leaves
-              of the hero video (owner, Nov 2026). 44px tap target either way. */}
+              Over the hero it is full white with a heavier stroke and a tight
+              dark shadow: it used to be thin lines at 40% opacity, which
+              vanished into bright frames of the hero video (owner, Nov 2026;
+              a dark disc behind it was tried and rejected). 44px tap target. */}
           <div className="lg:hidden absolute right-8 top-1/2 -translate-y-1/2">
             <button
               className={cn(
-                "flex size-11 items-center justify-center -mr-2.5 rounded-full focus-visible:ring-2 focus-visible:ring-brand-teal transition-[color,background-color,box-shadow] duration-300",
+                "flex size-11 items-center justify-center -mr-2.5 focus-visible:ring-2 focus-visible:ring-brand-teal transition-[color,filter] duration-300",
                 scrolled
                   ? "text-charcoal"
-                  : "text-white bg-black/35 backdrop-blur-sm shadow-[0_0_0_1px_rgba(255,255,255,0.35)]"
+                  : "text-white [filter:drop-shadow(0_0_1px_rgba(0,0,0,0.8))_drop-shadow(0_1px_4px_rgba(0,0,0,0.6))]"
               )}
               aria-label="Open menu"
               onClick={() => setMenuOpen(true)}
             >
-              <Menu size={24} strokeWidth={2.25} />
+              <Menu size={28} strokeWidth={2.5} />
             </button>
           </div>
         </nav>
@@ -309,7 +310,7 @@ export function Navbar({ alwaysVisible = false, scrollThreshold = 80, brandAfter
             transition={{ duration: 0.35, ease: "easeInOut" }}
           >
             {/* Header row — identical to navbar */}
-            <div className="relative flex items-center justify-center px-8 py-3 border-b border-charcoal/10 shrink-0">
+            <div className="relative flex items-center justify-center px-8 py-3 border-b border-charcoal/20 shrink-0">
               <BrandLogo onClick={handleBrandClick} />
               <div className="flex-1 min-w-0 px-14 text-center">
                 <BrandText onClick={handleBrandClick} />
@@ -364,7 +365,7 @@ export function Navbar({ alwaysVisible = false, scrollThreshold = 80, brandAfter
                     </Link>
                     {/* between items only — a rule after the last one dangles,
                         since the first item has none above it */}
-                    {i < links.length - 1 && <div className="h-px bg-charcoal/10" />}
+                    {i < links.length - 1 && <div className="h-px bg-charcoal/25" />}
                   </m.div>
                 ))}
               </div>
