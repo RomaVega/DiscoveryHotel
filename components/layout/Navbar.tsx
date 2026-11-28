@@ -367,7 +367,9 @@ export function Navbar({ alwaysVisible = false, scrollThreshold = 80, brandAfter
                     </Link>
                     {/* between items only — a rule after the last one dangles,
                         since the first item has none above it */}
-                    {i < links.length - 1 && <div className="h-px bg-charcoal/25" />}
+                    {/* Fades out at both ends: a hard-edged full-width rule read like a
+                        table (owner, Nov 2026); gold variants were tried and rejected. */}
+                    {i < links.length - 1 && <div className="h-px opacity-30 bg-[linear-gradient(90deg,transparent,var(--color-charcoal)_30%,var(--color-charcoal)_70%,transparent)]" />}
                   </m.div>
                 ))}
               </div>
