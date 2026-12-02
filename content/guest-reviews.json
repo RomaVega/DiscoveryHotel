@@ -1,5 +1,5 @@
 {
-  "about": "Real reviews, copied by hand from the hotel's public listings and checked word for word against them on the date in copiedOn. Passages are never edited — typos stay — and are cut only at a sentence end. Only text[language] is the guest's; the other languages are our translations and render as such. To add one, copy it from the platform, keep the original, translate it into en and ru, and set copiedOn. Order here is display order.",
+  "about": "Real reviews, copied by hand from the hotel's public listings and checked word for word against them on the date in copiedOn. Passages are never edited — typos stay — and are cut only at a sentence end. Only text[language] is the guest's; the other languages are our translations and render as such. To add one, copy it from the platform, keep the original, translate it into en and ru, and set copiedOn. Order here is display order. The selection mirrors the platforms' own spread of scores (Dec 2026: Booking 67% at 9–10, 29% at 7–8, 4% below 7; Google 66% five-star, 23% four, 11% three or less), so keep critical reviews in roughly that share when adding or removing.",
   "heading": {
     "en": "Guest Reviews",
     "ru": "Отзывы Гостей"
@@ -103,10 +103,10 @@
       {
         "platform": "google",
         "label": {
-          "en": "Review us on Google",
-          "ru": "Отзыв на Google"
+          "en": "Write a review on Google",
+          "ru": "Написать отзыв в Google"
         },
-        "url": "https://maps.app.goo.gl/T7DgnrrwoCuvrEZA7"
+        "url": "https://g.page/r/CYZKNDcg4FzvEBM/review"
       },
       {
         "platform": "tripadvisor",
@@ -179,6 +179,38 @@
       "copiedOn": "2026-11-17"
     },
     {
+      "id": "booking-adam-2026-08",
+      "platform": "booking",
+      "author": "Adam",
+      "country": "Australia",
+      "travellerType": "solo",
+      "room": "deluxe-cottage",
+      "date": "2026-08",
+      "dateKind": "stay",
+      "score": 8,
+      "scale": 10,
+      "language": "en",
+      "text": {
+        "en": {
+          "passages": [
+            "Staff great and very helpful, food fantastic, the rooms excellent, just walking distance to restaurants and shops"
+          ],
+          "disliked": [
+            "The view to the ocean front disappointment due to a giant sea wall being constructed"
+          ]
+        },
+        "ru": {
+          "passages": [
+            "Персонал отличный и очень отзывчивый, еда фантастическая, номера прекрасные, до ресторанов и магазинов можно дойти пешком."
+          ],
+          "disliked": [
+            "Вид на океан разочаровал: строится огромная волнозащитная стена."
+          ]
+        }
+      },
+      "copiedOn": "2026-12-02"
+    },
+    {
       "id": "booking-adrian-2026-05",
       "platform": "booking",
       "author": "Adrian",
@@ -230,6 +262,38 @@
         }
       },
       "copiedOn": "2026-11-17"
+    },
+    {
+      "id": "booking-julie-2026-07",
+      "platform": "booking",
+      "author": "Julie",
+      "country": "Australia",
+      "travellerType": "group",
+      "room": "three-bedroom-villa",
+      "date": "2026-07",
+      "dateKind": "stay",
+      "score": 10,
+      "scale": 10,
+      "language": "en",
+      "text": {
+        "en": {
+          "passages": [
+            "We had choices. Hang at our own Villa, join the resort pool, or walk in to town."
+          ],
+          "disliked": [
+            "Maybe the Bed matrices need updating"
+          ]
+        },
+        "ru": {
+          "passages": [
+            "У нас был выбор: отдыхать на своей вилле, у общего бассейна или прогуляться в город."
+          ],
+          "disliked": [
+            "Возможно, матрасы стоит обновить."
+          ]
+        }
+      },
+      "copiedOn": "2026-12-02"
     },
     {
       "id": "agoda-ross-2024-08",
@@ -398,6 +462,42 @@
       "copiedOn": "2026-11-17"
     },
     {
+      "id": "booking-melinda-2025-01",
+      "platform": "booking",
+      "author": "Melinda",
+      "country": "Australia",
+      "travellerType": "group",
+      "room": "deluxe-cottage",
+      "date": "2025-01",
+      "dateKind": "stay",
+      "score": 8,
+      "scale": 10,
+      "language": "en",
+      "text": {
+        "en": {
+          "title": "Lovely spot, spacious room and really friendly stuff.",
+          "passages": [
+            "Huge room and well appointed. Nice views. Very quiet at night time and it was walking distance to plenty of cafés shops and massage businesses."
+          ],
+          "disliked": [
+            "The pebble finish in the shower was much too sharp and rough on the feet.",
+            "The restaurant could not be closed off completely from wind driven rain."
+          ]
+        },
+        "ru": {
+          "title": "Чудесное место, просторный номер и очень дружелюбный персонал.",
+          "passages": [
+            "Огромный, хорошо обставленный номер. Красивые виды. Ночью очень тихо, а до множества кафе, магазинов и массажных салонов можно дойти пешком."
+          ],
+          "disliked": [
+            "Галька на полу в душе слишком острая и грубая для ног.",
+            "Ресторан нельзя полностью закрыть от дождя, который заносит ветром."
+          ]
+        }
+      },
+      "copiedOn": "2026-12-02"
+    },
+    {
       "id": "google-marina-2024",
       "platform": "google",
       "author": "Марина К.",
@@ -447,6 +547,61 @@
         }
       },
       "copiedOn": "2026-11-17"
+    },
+    {
+      "id": "booking-rose-2026-07",
+      "platform": "booking",
+      "author": "Rose",
+      "country": "Australia",
+      "travellerType": "group",
+      "room": "three-bedroom-villa",
+      "date": "2026-07",
+      "dateKind": "stay",
+      "score": 7,
+      "scale": 10,
+      "language": "en",
+      "text": {
+        "en": {
+          "title": "Fun with friends,but nothing nice about Candidasa . No beach nothing good",
+          "passages": [
+            "Breakfast was good. Beach was poor."
+          ],
+          "disliked": [
+            "The beach has machines working all day trying to create a beach with rocks for about 2km. The rooms smell of mould and couldn’t sleep on pillows. When I complained about it they came with spray which fixed the problem for 10 minutes."
+          ]
+        },
+        "ru": {
+          "title": "Весело с друзьями, но в Чандидасе ничего хорошего. Пляжа нет, ничего хорошего",
+          "passages": [
+            "Завтрак был хороший. Пляж плохой."
+          ],
+          "disliked": [
+            "На пляже весь день работает техника — примерно на 2 км пытаются сделать пляж из камней. В номерах пахнет плесенью, на подушках невозможно было спать. Когда я пожаловалась, пришли с освежителем, который помог минут на десять."
+          ]
+        }
+      },
+      "copiedOn": "2026-12-02"
+    },
+    {
+      "id": "google-raylee-2025",
+      "platform": "google",
+      "author": "Raylee R.",
+      "score": 4,
+      "scale": 5,
+      "language": "en",
+      "text": {
+        "en": {
+          "passages": [
+            "Had 4 night stay here. The location is great.  The Bungalows where very roomy and clean. Loved swimming in the pool overlooking the ocean. If they had a competitive price for massage they might get more people in would be my only complaint.  The breakfast was lovely. Will definitely come back and stay again next time more than 4 nights."
+          ]
+        },
+        "ru": {
+          "passages": [
+            "Провели здесь 4 ночи. Расположение отличное. Бунгало очень просторные и чистые. Очень понравилось плавать в бассейне с видом на океан. Единственное замечание: если бы цены на массаж были конкурентнее, к ним приходило бы больше людей. Завтрак был чудесный. Обязательно вернёмся и в следующий раз останемся больше чем на 4 ночи."
+          ]
+        }
+      },
+      "copiedOn": "2026-12-02"
     },
     {
       "id": "google-jessica-2026-08",
@@ -547,6 +702,37 @@
       "copiedOn": "2026-11-17"
     },
     {
+      "id": "google-vera-2026",
+      "platform": "google",
+      "author": "Vera M.",
+      "date": "2026",
+      "dateKind": "review",
+      "score": 2,
+      "scale": 5,
+      "language": "ru",
+      "text": {
+        "ru": {
+          "passages": [
+            "Своего пляжа нет, на 2-х ближайших - какие-то работы по укреплению, что означает, что в 5 утра начинается грохот и долбеж((",
+            "Персонал пытается состричь с тебя деньги за все - абсолютно за все, за каждый шаг.",
+            "На Virgin beach поехать - платно. Прачечная - в 5 раз дороже обычного.",
+            "Питание скудное, спа посредственный.",
+            "Поставила 2 звезды за красивые, новые домики со всеми удобствами."
+          ]
+        },
+        "en": {
+          "passages": [
+            "There's no beach of its own, and on the two nearest ones there's some kind of reinforcement work, which means the banging and pounding starts at 5 a.m. :(",
+            "The staff try to get money out of you for everything — absolutely everything, every step.",
+            "Going to Virgin Beach costs extra. Laundry is five times the usual price.",
+            "The food is meagre, the spa mediocre.",
+            "I gave 2 stars for the beautiful new cottages with all the amenities."
+          ]
+        }
+      },
+      "copiedOn": "2026-12-02"
+    },
+    {
       "id": "agoda-sergey-2025-02",
       "platform": "agoda",
       "author": "Sergey",
@@ -572,6 +758,40 @@
         }
       },
       "copiedOn": "2026-11-17"
+    },
+    {
+      "id": "booking-edita-2024-09",
+      "platform": "booking",
+      "author": "Edita",
+      "country": "Lithuania",
+      "travellerType": "family",
+      "room": "deluxe-cottage",
+      "date": "2024-09",
+      "dateKind": "stay",
+      "score": 8,
+      "scale": 10,
+      "language": "en",
+      "text": {
+        "en": {
+          "title": "Ok hotel for a few nights",
+          "passages": [
+            "The hotel grounds were great, spacious room, many little nooks and crannies to hide from the sun and all nicely spaced out. Nice breakfast. Friendly staff"
+          ],
+          "disliked": [
+            "Housekeeping at 8:30?? I've never experienced this, very early. Pillows were huge, quite uncomfortable. And worst part was the big red ants in the bathroom. I know its Bali, but still. We stayed in other hotels and they had none. Also smell of sewage in the bathroom"
+          ]
+        },
+        "ru": {
+          "title": "Неплохой отель на несколько ночей",
+          "passages": [
+            "Территория отеля замечательная, номер просторный, много укромных уголков, где можно спрятаться от солнца, и всё хорошо разнесено. Хороший завтрак. Дружелюбный персонал."
+          ],
+          "disliked": [
+            "Уборка в 8:30?? Никогда такого не встречала, очень рано. Подушки огромные и довольно неудобные. А хуже всего — большие рыжие муравьи в ванной. Понимаю, что это Бали, но всё же: в других отелях их не было. И ещё запах канализации в ванной."
+          ]
+        }
+      },
+      "copiedOn": "2026-12-02"
     },
     {
       "id": "google-giulia-2025",
@@ -623,6 +843,31 @@
         }
       },
       "copiedOn": "2026-11-17"
+    },
+    {
+      "id": "google-bogdan-2024",
+      "platform": "google",
+      "author": "Bogdan B.",
+      "score": 4,
+      "scale": 5,
+      "language": "en",
+      "text": {
+        "en": {
+          "passages": [
+            "Nice hotel big rooms and bathrooms",
+            "Friendly staff at the reception but the breakfeast could be a little bit imprroved.  .you have 2 or 3 options to choose between You have same breakfast .Fortunately we stayed just for a few days.",
+            "There is no beach"
+          ]
+        },
+        "ru": {
+          "passages": [
+            "Хороший отель, большие номера и ванные.",
+            "Дружелюбный персонал на ресепшене, но завтрак можно бы немного улучшить: выбор из 2–3 вариантов, и каждый день одно и то же. К счастью, мы остановились всего на несколько дней.",
+            "Пляжа нет."
+          ]
+        }
+      },
+      "copiedOn": "2026-12-02"
     },
     {
       "id": "booking-vicki-2025-07",
@@ -678,6 +923,76 @@
       "copiedOn": "2026-11-17"
     },
     {
+      "id": "booking-selina-2025-05",
+      "platform": "booking",
+      "author": "Selina",
+      "country": "Germany",
+      "travellerType": "couple",
+      "room": "deluxe-cottage",
+      "date": "2025-05",
+      "dateKind": "stay",
+      "score": 5,
+      "scale": 10,
+      "language": "de",
+      "text": {
+        "de": {
+          "title": "Oke, aber nicht nochmal.",
+          "passages": [
+            "Der Pool und die Aussicht über das Meer sind wirklich schön."
+          ],
+          "disliked": [
+            "Leider kann man in das Meer nur mit Badeschuhen und auch nur bei Ebbe gehen.",
+            "Das Essen ist für die Portionen und den nicht vorhandenen Geschmack wirklich teuer, wir waren nach dem ersten Abendessen nur in den nebenliegenden Hotelrestaurants essen die sowohl günstiger als auch besser sind.",
+            "Die Matratze ist Ultra unbequem und das Doppelnett besteht aus zwei zusammengerückten Einzelbetten."
+          ]
+        },
+        "en": {
+          "title": "Okay, but not again.",
+          "passages": [
+            "The pool and the view over the sea are really lovely."
+          ],
+          "disliked": [
+            "Unfortunately you can only get into the sea in water shoes, and only at low tide.",
+            "The food is really expensive for the portions and the lack of flavour; after the first dinner we only ate at the neighbouring hotel restaurants, which were both cheaper and better.",
+            "The mattress is extremely uncomfortable, and the double bed is two single beds pushed together."
+          ]
+        },
+        "ru": {
+          "title": "Нормально, но больше не приедем.",
+          "passages": [
+            "Бассейн и вид на море действительно прекрасные."
+          ],
+          "disliked": [
+            "К сожалению, в море можно зайти только в специальной обуви и только во время отлива.",
+            "Еда слишком дорогая для таких порций и отсутствия вкуса — после первого ужина мы ели только в ресторанах соседних отелей, где и дешевле, и лучше.",
+            "Матрас крайне неудобный, а двуспальная кровать — это две сдвинутые односпальные."
+          ]
+        }
+      },
+      "copiedOn": "2026-12-02"
+    },
+    {
+      "id": "google-nasir-2024",
+      "platform": "google",
+      "author": "Nasir F.",
+      "score": 5,
+      "scale": 5,
+      "language": "en",
+      "text": {
+        "en": {
+          "passages": [
+            "Beautiful old hotel. With high ceilings rooms and wash room that's so big you could have a party! Loved the hotel food. Surrounding gardens are breath taking beautiful! The staff are amazing helpful and ever so polite.  Not that interesting swimming pool but relaxing."
+          ]
+        },
+        "ru": {
+          "passages": [
+            "Красивый старый отель. Номера с высокими потолками, а ванная такая большая, что можно устроить вечеринку! Очень понравилась еда в отеле. Сады вокруг потрясающе красивые! Персонал невероятно отзывчивый и очень вежливый. Бассейн не самый интересный, но расслабляет."
+          ]
+        }
+      },
+      "copiedOn": "2026-12-02"
+    },
+    {
       "id": "agoda-evgenii-2025-01",
       "platform": "agoda",
       "author": "Evgenii",
@@ -728,6 +1043,32 @@
         }
       },
       "copiedOn": "2026-11-17"
+    },
+    {
+      "id": "agoda-merrin-2023-09",
+      "platform": "agoda",
+      "author": "Merrin",
+      "country": "Australia",
+      "travellerType": "couple",
+      "room": "deluxe-cottage",
+      "date": "2023-09",
+      "dateKind": "stay",
+      "score": 8,
+      "scale": 10,
+      "language": "en",
+      "text": {
+        "en": {
+          "passages": [
+            "Huge, comfortable room. Lovely staff and great location. Pool was disappointing (small and strange shape). We thought the roosters next door would be a problem but they weren't. Food was lovely but there are many other options near the resort."
+          ]
+        },
+        "ru": {
+          "passages": [
+            "Огромный, удобный номер. Чудесный персонал и отличное расположение. Бассейн разочаровал (маленький и странной формы). Мы думали, что петухи по соседству будут мешать, но нет. Еда прекрасная, хотя рядом с отелем много других вариантов."
+          ]
+        }
+      },
+      "copiedOn": "2026-12-02"
     },
     {
       "id": "booking-natasha-2026-09",
