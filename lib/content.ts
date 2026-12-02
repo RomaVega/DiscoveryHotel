@@ -1,10 +1,10 @@
 import type {
-  HomePageData, ContactData, ReviewsData, ResolvedReview, RatingAggregate,
-  LocalizedString, Locale,
+  HomePageData, ContactData, ReviewsData, RatingAggregate,
   RoomsPageData, DiningPageData, SpaPageData, TransferPageData,
   DivingPageData, ExcursionsPageData, EventsPageData, CarRentalPageData,
   AboutPageData, ExperiencesHubData,
   FaqPageData, LocationPageData, LegalPageData, WeddingsPageData, Offer,
+  GuestReviewsPageData,
 } from "./types";
 import {
   homePageSchema, contactSchema, reviewsSchema,
@@ -12,6 +12,7 @@ import {
   divingPageSchema, excursionsPageSchema, eventsPageSchema, carRentalPageSchema,
   aboutPageSchema, experiencesHubSchema,
   faqPageSchema, locationPageSchema, legalPageSchema, weddingsPageSchema,
+  guestReviewsPageSchema,
 } from "./validation";
 
 import homeData from "@/content/home.json";
@@ -32,6 +33,7 @@ import locationData from "@/content/location.json";
 import privacyData from "@/content/privacy.json";
 import termsData from "@/content/terms.json";
 import weddingsData from "@/content/weddings.json";
+import guestReviewsData from "@/content/guest-reviews.json";
 
 export function getHomePageData(): HomePageData {
   return homePageSchema.parse(homeData);
@@ -50,19 +52,9 @@ export function getRatingAggregates(): RatingAggregate[] {
   return [...reviewsSchema.parse(reviewsData).aggregates].sort((a, b) => b.count - a.count);
 }
 
-/**
- * Reviews with author/text flattened to `locale`, for passing into the
- * client-side marquee. See ResolvedReview for why this is resolved server-side.
- */
-export function getReviews(locale: Locale): ResolvedReview[] {
-  const resolve = (v: LocalizedString): string =>
-    typeof v === "string" ? v : v[locale];
-
-  return reviewsSchema.parse(reviewsData).reviews.map((review) => ({
-    ...review,
-    author: resolve(review.author),
-    text: resolve(review.text),
-  }));
+/** The /reviews page: copy, theme quotes and the hand-copied real reviews. */
+export function getGuestReviewsPageData(): GuestReviewsPageData {
+  return guestReviewsPageSchema.parse(guestReviewsData);
 }
 
 export function getRoomsPageData(): RoomsPageData {
