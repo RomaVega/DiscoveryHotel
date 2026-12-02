@@ -4,8 +4,8 @@ metaTitle: "Bali Coast Trail 2026: Race Guide & Where to Stay | Orlowsky Discove
 description: "Dates, distances, start times, entry fees and the weekend schedule for the Bali Coast Trail, 12–13 December 2026 in Candidasa, plus where to stay near the start."
 excerpt: "Race weekend in Candidasa, explained: the four distances and who each one suits, the schedule, getting here, December trail conditions, and staying a 10-minute walk from the start line."
 published: "2026-10-22"
-updated: "2026-12-02"
-factsChecked: "2026-12-02"
+updated: "2026-12-03"
+factsChecked: "2026-12-03"
 author: "the Orlowsky Discovery team in Candidasa"
 hero:
   src: /images/blog/blog-bali-coast-trail-temple-gate-agung.webp
@@ -204,7 +204,7 @@ The 50K starts in full darkness, so you'll need a working headlamp with spare ba
 
 ## Mandatory gear
 
-Each distance has its own list, published on the [gear page](https://balicoasttrail.com/race-info/mandatory-gear). The lists grow with the distance: the 7K asks for seven items, the 50K for fourteen. Mandatory items stay with you for the whole race. The GPX tracks for all four distances are on the organiser's [downloads page](https://balicoasttrail.com/race-info/downloads).
+Each distance has its own list, published on the [gear page](https://balicoasttrail.com/race-info/mandatory-gear). The lists grow with the distance: the 7K asks for six items, the 50K for fourteen. Mandatory items stay with you for the whole race. The GPX tracks for all four distances are on the organiser's [downloads page](https://balicoasttrail.com/race-info/downloads).
 
 ### 50K
 
@@ -266,11 +266,10 @@ Recommended: a headlamp with spare batteries, trekking poles, a buff or mask, an
 - [ ] a personal first-aid kit
 - [ ] the GPX track or a map on your watch or phone
 - [ ] money
-- [ ] a foldable cup
 
 Recommended: energy food or bars, a running pack, vest or belt, a windproof or waterproof jacket or raincoat, a whistle, trekking poles, a buff or mask, an ice bandana and sunglasses.
 
-Water stations do not hand out disposable cups, which is why the cup is on every list. There are random gear checks before the start and after the finish, and missing items can mean a penalty or disqualification. Check the [official gear page](https://balicoasttrail.com/race-info/mandatory-gear) again before you pack.
+A foldable cup is mandatory for the 50K, 30K and 15K. The 7K list included one until early December, but the gear page now marks it "not required" for the 7K. If you want to drink at the 7K's water station, ask at the briefing whether cups are provided, or bring your own. There are random gear checks before the start and after the finish, and missing items can mean a penalty or disqualification. Check the [official gear page](https://balicoasttrail.com/race-info/mandatory-gear) again before you pack.
 
 ## After the finish: recovery in Candidasa
 
@@ -292,7 +291,7 @@ Supporters get a good weekend out of it too. The long races fill most of Saturda
 
 ## Before you book: what to double-check
 
-The race site is still filling in, and a few details are missing or disagree between pages. As of 2 December 2026:
+The race site is still filling in, and a few details are missing or disagree between pages. As of 3 December 2026:
 
 - **7K start time:** 05:30 on the 7K and home pages, 06:00 on the schedule (whose 09:00 cut-off is counted from 06:00).
 - **50K drop bag:** the drop bag and medical support at km 27 are no longer on the 50K page.
