@@ -4,8 +4,8 @@ metaTitle: "Bali Coast Trail 2026: Race Guide & Where to Stay | Orlowsky Discove
 description: "Dates, distances, start times, entry fees and the weekend schedule for the Bali Coast Trail, 12–13 December 2026 in Candidasa, plus where to stay near the start."
 excerpt: "Race weekend in Candidasa, explained: the four distances and who each one suits, the schedule, getting here, December trail conditions, and staying a 10-minute walk from the start line."
 published: "2026-10-22"
-updated: "2026-11-05"
-factsChecked: "2026-11-05"
+updated: "2026-12-02"
+factsChecked: "2026-12-02"
 author: "the Orlowsky Discovery team in Candidasa"
 hero:
   src: /images/blog/blog-bali-coast-trail-temple-gate-agung.webp
@@ -144,17 +144,17 @@ We live and work here, so this guide covers what the race site doesn't: what the
 
 [[races]]
 
-The race is listed with ITRA and the UTMB Index, and the 30K and 50K carry ITRA points.
+The race is listed with ITRA and the UTMB Index. The 50K carries 3 ITRA points and the 30K carries 2.
 
 ### 50K: the full coastline ultra
 
-The flagship distance starts in the dark. You follow the coast out of Candidasa, then climb into the Karangasem hills on village roads and plantation trails. The middle of the course crosses ridges and terraced rice fields and holds the steepest climbs, before it drops back to the sea to finish in Candidasa. The course profile shows five water stations. The 50K page used to list a drop bag and medical support at km 27 and intermediate cut-offs from 08:00 at km 18 to 14:30 at km 44, but both have since been taken off the page, so check them at the race briefing. This one is for runners with a trail ultra or a marathon behind them.
+The flagship distance starts in the dark. You follow the coast out of Candidasa, then climb into the Karangasem hills on village roads and plantation trails. The middle of the course crosses ridges and terraced rice fields and holds the steepest climbs, before it drops back to the sea to finish in Candidasa. The course profile shows six water stations. There are two intermediate cut-offs, counted from the 04:00 start: 7 hours at water station 3 (km 23), which is 11:00, and 12 hours at water station 6 (km 44), which is 16:00. The 50K page used to list a drop bag and medical support at km 27, but it no longer mentions them, so ask at the race briefing. This one is for runners with a trail ultra or a marathon behind them.
 
 ![Green sea cliffs above a curving beach and a turquoise bay full of fishing boats, with Mount Agung rising behind the coast](/images/blog/blog-bali-coast-trail-cliffs-agung.webp "Courtesy of Bali Coast Trail")
 
 ### 30K: coast and hills
 
-A step towards ultra distance, mixing coastline with hill climbs past cliffs, rivers and rice fields. With 1,438 m of climbing it is a real mountain run, not a long road race on dirt.
+A step towards ultra distance, mixing coastline with hill climbs past cliffs, rivers and rice fields. With 1,438 m of climbing it is a real mountain run, not a long road race on dirt. The course profile shows three water stations, and there is one intermediate cut-off: 7 hours from the 05:00 start at water station 3 (km 23), which is 12:00.
 
 ### 15K: runnable, with a few sharp climbs
 
@@ -204,18 +204,73 @@ The 50K starts in full darkness, so you'll need a working headlamp with spare ba
 
 ## Mandatory gear
 
-Each distance will have its own list, and the organiser is still finalising them. As of 5 November 2026 **no list is published for any distance**: the [gear page](https://balicoasttrail.com/race-info/mandatory-gear) shows all four as "coming soon", the rules say the gear is listed on each distance's page, and those pages only link back to the gear page. The organiser's site carried a list for the **50K** in October and has since taken it down, so treat it as a preview rather than the final word:
+Each distance has its own list, published on the [gear page](https://balicoasttrail.com/race-info/mandatory-gear). The lists grow with the distance: the 7K asks for seven items, the 50K for fourteen. Mandatory items stay with you for the whole race. The GPX tracks for all four distances are on the organiser's [downloads page](https://balicoasttrail.com/race-info/downloads).
 
-- [ ] a hydration system holding at least 1.5 litres
-- [ ] a headlamp with spare batteries
-- [ ] a survival blanket, at least 1.4 × 2 m
+### 50K
+
+- [ ] your race bib
+- [ ] water or a flask, at least 1 litre
+- [ ] a mobile phone
+- [ ] a personal first-aid kit
+- [ ] the GPX track or a map on your watch or phone
+- [ ] money
+- [ ] energy food or bars
+- [ ] a running pack, vest or belt
+- [ ] a windproof or waterproof jacket, or a raincoat
 - [ ] a whistle
-- [ ] a mobile phone with the race emergency number saved
-- [ ] a personal cup, because water stations will not hand out disposable cups
-- [ ] at least 400 kcal of food in reserve
-- [ ] your race bib, worn on the front and visible at all times
+- [ ] a foldable cup
+- [ ] an emergency blanket
+- [ ] a headlamp with spare batteries
+- [ ] a foldable bowl or plate, with a spoon and fork
 
-The rules already name a personal cup as mandatory for everyone. There are random gear checks before the start and after the finish, and missing items can mean a penalty or disqualification. Check the [official gear page](https://balicoasttrail.com/race-info/mandatory-gear) for your own distance before you pack.
+Recommended: trekking poles, a buff or mask, an ice bandana and sunglasses.
+
+### 30K
+
+- [ ] your race bib
+- [ ] water or a flask, at least 1 litre
+- [ ] a mobile phone
+- [ ] a personal first-aid kit
+- [ ] the GPX track or a map on your watch or phone
+- [ ] money
+- [ ] energy food or bars
+- [ ] a running pack, vest or belt
+- [ ] a windproof or waterproof jacket, or a raincoat
+- [ ] a whistle
+- [ ] a foldable cup
+- [ ] an emergency blanket
+
+Recommended: a headlamp with spare batteries, trekking poles, a buff or mask, an ice bandana and sunglasses.
+
+### 15K
+
+- [ ] your race bib
+- [ ] water or a flask, at least 500 ml
+- [ ] a mobile phone
+- [ ] a personal first-aid kit
+- [ ] the GPX track or a map on your watch or phone
+- [ ] money
+- [ ] energy food or bars
+- [ ] a running pack, vest or belt
+- [ ] a windproof or waterproof jacket, or a raincoat
+- [ ] a whistle
+- [ ] a foldable cup
+
+Recommended: a headlamp with spare batteries, trekking poles, a buff or mask, an ice bandana and sunglasses.
+
+### 7K
+
+- [ ] your race bib
+- [ ] water or a flask, at least 250 ml
+- [ ] a mobile phone
+- [ ] a personal first-aid kit
+- [ ] the GPX track or a map on your watch or phone
+- [ ] money
+- [ ] a foldable cup
+
+Recommended: energy food or bars, a running pack, vest or belt, a windproof or waterproof jacket or raincoat, a whistle, trekking poles, a buff or mask, an ice bandana and sunglasses.
+
+Water stations do not hand out disposable cups, which is why the cup is on every list. There are random gear checks before the start and after the finish, and missing items can mean a penalty or disqualification. Check the [official gear page](https://balicoasttrail.com/race-info/mandatory-gear) again before you pack.
 
 ## After the finish: recovery in Candidasa
 
@@ -237,12 +292,11 @@ Supporters get a good weekend out of it too. The long races fill most of Saturda
 
 ## Before you book: what to double-check
 
-The race site is still filling in, and a few details are missing or disagree between pages. As of 5 November 2026:
+The race site is still filling in, and a few details are missing or disagree between pages. As of 2 December 2026:
 
 - **7K start time:** 05:30 on the 7K and home pages, 06:00 on the schedule (whose 09:00 cut-off is counted from 06:00).
-- **50K course details:** the drop bag at km 27 and the intermediate cut-offs are no longer on the 50K page.
-- **Race pack collection:** the schedule lists dates and times, but the venue details and what to bring are still marked "coming soon". So is the letter of authorisation for collecting someone else's pack.
-- **Gear:** no list is published for any distance.
-- **Downloads:** the race guide, GPX tracks, waiver and PAR-Q health questionnaire are all still "coming soon".
+- **50K drop bag:** the drop bag and medical support at km 27 are no longer on the 50K page.
+- **Race pack collection:** the schedule lists dates and times, but the venue details and what to bring are still marked "coming soon". So is the section on collecting someone else's pack.
+- **Downloads:** the GPX tracks are out, but the race guide, waiver, PAR-Q health questionnaire and the letter of authorisation for collecting someone else's pack are still "coming soon".
 
 We'll update this guide as the official pages fill in. For anything that affects your race, the [official site](https://balicoasttrail.com/) and the organiser's Instagram, [@balicoasttrail](https://www.instagram.com/balicoasttrail/), have the final word.
