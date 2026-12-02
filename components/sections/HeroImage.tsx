@@ -74,39 +74,56 @@ export function HeroImage({ hero }: HeroImageProps) {
   }, []);
   const videoRef = useRef<HTMLVideoElement>(null);
 
-  // Warm-then-rewind: let the video autoplay invisibly to warm the decoder pipeline and fetch
-  // eagerly (video-first — the clip is the star; the poster is only the no-blank-screen
-  // fallback). Once 6 frames are painted (decoder hot), pause and seek back to 0, then reveal +
-  // play — so visible playback always starts at frame 0, landing seamlessly on the matching
-  // poster (the poster IS this video's first frame). Opacity is mutated via ref (no re-render).
+  // Set once the visitor taps pause, so a late-starting clip never overrides them.
+  const userPausedRef = useRef(false);
+
+  // Poster first, video after. The <video> ships with preload="none" and no autoPlay, so
+  // nothing of the clip is fetched while the page itself is loading: the poster, the CSS, the
+  // fonts and the JS that makes the page work get the connection to themselves. Once the
+  // window `load` event has fired, the clip is started.
+  //
+  // Then warm-then-rewind: play invisibly to warm the decoder; once 6 frames are painted,
+  // pause and seek back to 0, then reveal + play — so visible playback always starts at frame 0,
+  // landing seamlessly on the matching poster (the poster IS this video's first frame).
+  // Opacity is mutated via ref (no re-render).
   useEffect(() => {
     const v = videoRef.current;
     if (!v) return;
     let revealed = false;
     let handle = 0;
+    let timer: ReturnType<typeof setTimeout> | undefined;
     const reveal = () => {
       if (revealed) return;
       revealed = true;
       v.style.opacity = "1";
-      if (v.paused) v.play().catch(() => {});
+      if (v.paused && !userPausedRef.current) v.play().catch(() => {});
     };
-    const timer = setTimeout(reveal, 2500); // safety fallback
-    if (typeof v.requestVideoFrameCallback === "function") {
-      let count = 0;
-      const cb = () => {
-        count++;
-        if (count >= 6) {
-          v.pause();
-          v.currentTime = 0;
-          requestAnimationFrame(reveal); // ensure seek lands before opacity flip
-          return;
-        }
+    const start = () => {
+      if (userPausedRef.current) return;
+      v.preload = "auto";
+      v.play().catch(() => {});
+      // Safety fallback, counted from the start of the fetch rather than from mount.
+      timer = setTimeout(reveal, 2500);
+      if (typeof v.requestVideoFrameCallback === "function") {
+        let count = 0;
+        const cb = () => {
+          count++;
+          if (count >= 6) {
+            v.pause();
+            v.currentTime = 0;
+            requestAnimationFrame(reveal); // ensure seek lands before opacity flip
+            return;
+          }
+          handle = v.requestVideoFrameCallback(cb);
+        };
         handle = v.requestVideoFrameCallback(cb);
-      };
-      handle = v.requestVideoFrameCallback(cb);
-    }
+      }
+    };
+    if (document.readyState === "complete") start();
+    else window.addEventListener("load", start, { once: true });
     return () => {
-      clearTimeout(timer);
+      window.removeEventListener("load", start);
+      if (timer) clearTimeout(timer);
       if (handle && typeof v.cancelVideoFrameCallback === "function") v.cancelVideoFrameCallback(handle);
     };
   }, []);
@@ -114,8 +131,9 @@ export function HeroImage({ hero }: HeroImageProps) {
   // unlike <picture> it never re-evaluates the <source media> attributes again. A viewport that
   // crosses the 767px boundary after load (phone rotation, window resize, browser zoom) is left
   // holding the wrong clip, and object-cover crops the portrait one hard on a landscape box.
-  // Re-select by hand on a real breakpoint flip: load() re-reads the sources and restores the
-  // autoplay flag, so playback resumes on its own — unless the visitor had deliberately paused.
+  // Re-select by hand on a real breakpoint flip: load() re-reads the sources. There is no
+  // autoplay attribute (see above), so playback is restarted explicitly — unless the clip was
+  // not playing, either because the visitor paused it or because it has not started yet.
   useEffect(() => {
     if (!hero.videoMobile) return;
     const mql = window.matchMedia("(max-width: 767px)");
@@ -124,7 +142,7 @@ export function HeroImage({ hero }: HeroImageProps) {
       if (!v) return;
       const wasPaused = v.paused;
       v.load();
-      if (wasPaused) v.addEventListener("loadeddata", () => v.pause(), { once: true });
+      if (!wasPaused) v.play().catch(() => {});
     };
     mql.addEventListener("change", onChange);
     return () => mql.removeEventListener("change", onChange);
@@ -157,8 +175,17 @@ export function HeroImage({ hero }: HeroImageProps) {
   const toggleVideo = () => {
     const video = videoRef.current;
     if (!video) return;
-    if (video.paused) { video.play(); setPaused(false); }
-    else { video.pause(); setPaused(true); }
+    if (video.paused) {
+      userPausedRef.current = false;
+      video.preload = "auto";
+      video.style.opacity = "1";
+      video.play().catch(() => {});
+      setPaused(false);
+    } else {
+      userPausedRef.current = true;
+      video.pause();
+      setPaused(true);
+    }
   };
 
   return (
@@ -217,7 +244,9 @@ export function HeroImage({ hero }: HeroImageProps) {
       {hero.video && (
         <video
           ref={videoRef}
-          autoPlay muted loop playsInline preload="auto"
+          // No autoPlay and preload="none": the clip is started after window load (see the
+          // effect above), so it never competes with the poster for the connection.
+          muted loop playsInline preload="none"
           style={{ opacity: 0, willChange: "opacity", transform: "translateZ(0)" }}
           className="absolute inset-0 h-full w-full object-cover"
         >
