@@ -128,6 +128,9 @@ export interface Offer {
   /** Promo code shown on the card and carried into the WhatsApp enquiry, so
       reception sees it whether or not the booking engine knows about it. */
   code?: string;
+  /** A page that tells the rest of the story — the race guide behind a race
+      offer. Shown on the card as a text link under the description. */
+  link?: PageLink;
 }
 
 export interface OffersData {
