@@ -1,6 +1,5 @@
 import type {
-  HomePageData, ContactData, ReviewsData, ResolvedReview, RatingAggregate,
-  LocalizedString, Locale,
+  HomePageData, ContactData, ReviewsData, RatingAggregate,
   RoomsPageData, DiningPageData, SpaPageData, TransferPageData,
   DivingPageData, ExcursionsPageData, EventsPageData, CarRentalPageData,
   AboutPageData, ExperiencesHubData,
@@ -51,21 +50,6 @@ export function getReviewsData(): ReviewsData {
 /** Third-party platform ratings, ordered by review count — largest sample first. */
 export function getRatingAggregates(): RatingAggregate[] {
   return [...reviewsSchema.parse(reviewsData).aggregates].sort((a, b) => b.count - a.count);
-}
-
-/**
- * Reviews with author/text flattened to `locale`, for passing into the
- * client-side marquee. See ResolvedReview for why this is resolved server-side.
- */
-export function getReviews(locale: Locale): ResolvedReview[] {
-  const resolve = (v: LocalizedString): string =>
-    typeof v === "string" ? v : v[locale];
-
-  return reviewsSchema.parse(reviewsData).reviews.map((review) => ({
-    ...review,
-    author: resolve(review.author),
-    text: resolve(review.text),
-  }));
 }
 
 /** The /reviews page: copy, theme quotes and the hand-copied real reviews. */

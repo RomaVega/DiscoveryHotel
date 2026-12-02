@@ -283,7 +283,7 @@ Posts live in `content/blog/<slug>.<en|ru>.md`: YAML frontmatter, validated by `
 - **Dates:** Booking.com/Agoda give the month of stay (`date: YYYY-MM`, `dateKind: stay`). Google shows only "a year ago", which spans two years — set a `YYYY` only when it is certain, otherwise leave the date out.
 - **"Read on …" links** go to the listing URL from `content/reviews.json` aggregates, so the scores band and the cards cannot disagree.
 - **No review structured data**, and no `aggregateRating` on the Hotel entity: Google's review-snippet guidelines forbid marking up ratings or reviews taken from other sites, and breaking them can bring a manual action. The site-wide `aggregateRating` was removed for this reason (Nov 2026).
-- The home page's scrolling strip (`reviews` in `content/reviews.json`) is a separate, older set; it links to `/reviews`.
+- **The home page's scrolling strip reads the same file** through `getStripReviews` in [lib/guest-reviews.ts](lib/guest-reviews.ts): each card shows the platform's own score on its own scale, the passages joined by " … ", and the translation label. It used to carry 51 quotes of its own in `content/reviews.json` (now aggregates only) that matched no listing — all 5 stars, one praising a "private beach" the hotel does not have — so it has no content of its own any more and cannot drift from the wall. It links to `/reviews`.
 
 ## Environment Variables
 

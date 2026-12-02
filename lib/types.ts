@@ -210,15 +210,6 @@ export interface ContactData {
   googleMapsUrl: string;
 }
 
-export interface Review {
-  author: LocalizedString;
-  country?: string;
-  date: string;
-  rating: number; // 1–5
-  text: LocalizedString;
-  source: "booking" | "google";
-}
-
 /**
  * A hotel rating as published by a third-party booking or review platform.
  * Displayed verbatim and linked back to the source so any visitor can check it —
@@ -238,19 +229,27 @@ export interface RatingAggregate {
 
 export interface ReviewsData {
   aggregates: RatingAggregate[];
-  reviews: Review[];
 }
 
 /**
- * A Review with its LocalizedStrings already flattened to one locale.
- * Reviews cross into a client component, so resolving them on the server keeps
- * the other locale's text out of the RSC payload. Safe because locale is
- * route-determined (`/ru/*` vs everything else) and never changes in place —
- * revisit if an in-page language toggle is ever added.
+ * One card of the home page's scrolling strip: a review from
+ * content/guest-reviews.json, flattened to one locale on the server so the
+ * client marquee receives only that language. The strip and /reviews share one
+ * source, so the home page can only show reviews that are on the wall.
  */
-export interface ResolvedReview extends Omit<Review, "author" | "text"> {
+export interface ResolvedReview {
+  id: string;
   author: string;
+  /** "Poland · Stayed July 2026", in the page's language. */
+  meta: string;
+  platformName: string;
+  /** As the platform wrote it: "9.6", "10", "5". */
+  score: string;
+  scale: 5 | 10;
+  /** The review's passages joined by " … ", so every cut stays visible. */
   text: string;
+  /** "Translated from Russian" when the text is our translation, else null. */
+  translatedFrom: string | null;
 }
 
 // ── /reviews ────────────────────────────────────────────────────────────────

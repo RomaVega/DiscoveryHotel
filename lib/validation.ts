@@ -193,15 +193,6 @@ export const contactSchema = z.object({
   googleMapsUrl: z.string(),
 });
 
-const review = z.object({
-  author: localizedString,
-  country: z.string().optional(),
-  date: z.string(),
-  rating: z.number(),
-  text: localizedString,
-  source: z.enum(["booking", "google"]),
-});
-
 const ratingAggregate = z.object({
   platform: z.string(),
   score: z.number().positive(),
@@ -215,7 +206,6 @@ const ratingAggregate = z.object({
 
 export const reviewsSchema = z.object({
   aggregates: z.array(ratingAggregate),
-  reviews: z.array(review),
 });
 
 // ── /reviews ────────────────────────────────────────────────────────────────

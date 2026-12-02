@@ -6,7 +6,7 @@
  * original each translated card carries for "Show original".
  */
 import type {
-  GuestReview, GuestReviewsPageData, Locale, LocalizedString, RatingAggregate, ResolvedGuestReview, ReviewPlatform,
+  GuestReview, GuestReviewsPageData, Locale, LocalizedString, RatingAggregate, ResolvedGuestReview, ResolvedReview, ReviewPlatform,
 } from "./types";
 import { fill } from "./utils";
 import { getGuestReviewsPageData, getRatingAggregates } from "./content";
@@ -142,4 +142,27 @@ export function getGuestReviews(locale: Locale): ResolvedGuestReview[] {
 /** What a /reviews page file calls: the theme quotes for its locale. */
 export function getReviewThemes(locale: Locale): ResolvedTheme[] {
   return resolveThemes(getGuestReviewsPageData(), locale);
+}
+
+/**
+ * What the home page calls: the same reviews as /reviews, cut down to what a
+ * strip card shows. The old strip carried 51 unsourced quotes of its own; it
+ * now has no content of its own, so it cannot drift from the wall again.
+ */
+export function getStripReviews(locale: Locale): ResolvedReview[] {
+  const raw = getGuestReviewsPageData().reviews;
+  const countries: Record<string, string> = stringsFor(locale).countries;
+  return getGuestReviews(locale).map((r) => {
+    const country = raw.find((x) => x.id === r.id)?.country;
+    return {
+    id: r.id,
+    author: r.author,
+    meta: [country && countries[country], r.dateLabel].filter(Boolean).join(" · "),
+    platformName: r.platformName,
+    score: r.score,
+    scale: r.scale,
+    text: r.passages.join(" … "),
+    translatedFrom: r.translation?.label ?? null,
+    };
+  });
 }
