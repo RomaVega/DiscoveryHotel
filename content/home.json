@@ -707,7 +707,14 @@
           "en": "Quote code BCT2026 when you book. Show your race bib or registration email at check-in. One massage per registered runner.",
           "ru": "Назовите промокод BCT2026 при бронировании. При заезде покажите стартовый номер или письмо о регистрации. Один массаж на каждого зарегистрированного участника."
         },
-        "code": "BCT2026"
+        "code": "BCT2026",
+        "link": {
+          "href": "/blog/bali-coast-trail",
+          "label": {
+            "en": "Read the race guide",
+            "ru": "Читать гид по забегу"
+          }
+        }
       },
       {
         "title": {

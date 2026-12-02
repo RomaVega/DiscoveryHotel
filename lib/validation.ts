@@ -107,6 +107,12 @@ const experiencesData = z.object({
   items: z.array(experienceCard),
 });
 
+/** Internal, locale-agnostic path — LocalizedLink adds /ru. */
+const pageLink = z.object({
+  href: z.string().regex(/^\/[a-z0-9/-]*$/),
+  label: localizedString,
+});
+
 const offer = z.object({
   id: z.string().regex(/^[a-z0-9-]+$/).optional(),
   title: localizedString,
@@ -120,6 +126,7 @@ const offer = z.object({
   validity: localizedString.optional(),
   terms: localizedString.optional(),
   code: z.string().regex(/^[A-Z0-9-]+$/, "promo codes are upper-case letters, digits and hyphens").optional(),
+  link: pageLink.optional(),
 });
 
 const offersData = z.object({
@@ -382,12 +389,6 @@ export const divingPageSchema = z.object({
   imageAlt: z.string().optional(),
   bookingCta: bookingCtaData,
   helpCta: helpCta.optional(),
-});
-
-/** Internal, locale-agnostic path — LocalizedLink adds /ru. */
-const pageLink = z.object({
-  href: z.string().regex(/^\/[a-z0-9/-]*$/),
-  label: localizedString,
 });
 
 const eventService = z.object({
