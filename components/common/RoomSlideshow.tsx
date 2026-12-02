@@ -138,7 +138,10 @@ export function RoomSlideshow({
             alt={images[current].alt}
             fill
             sizes={sizes}
-            priority={current === 0}
+            // No `priority`: every slideshow sits below a hero, and `priority`
+            // emits a <link rel="preload"> in <head> — the home page was
+            // preloading four room, dining and gallery photos ahead of its
+            // own hero poster. Lazy (the default) fetches them on approach.
             className="object-cover"
             onLoad={() => setLoaded((prev) => ({ ...prev, [current]: true }))}
           />

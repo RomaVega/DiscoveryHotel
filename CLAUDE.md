@@ -219,11 +219,17 @@ Mirror the page under `app/ru/rooms/page.tsx` with translated metadata and `alte
 
 - 4.5:1 body text, 3:1 large text. Focus: `focus-visible:ring-2 focus-visible:ring-brand-teal focus-visible:ring-offset-2`.
 - Semantic HTML, one `<h1>` per page. Focus trap in modals, return focus on close.
-- Skip link as first focusable element. Hero video: `muted autoPlay playsInline` + pause button.
+- Skip link as first focusable element. Hero video: `muted loop playsInline preload="none"` + pause button — no `autoPlay`; it is started from script after window `load` (see [Performance](#performance)).
 
 ## Performance
 
 Targets: LCP < 2.5s (`priority` + `<link rel="preload">` on hero poster), CLS < 0.1, INP < 200ms, first-load JS < 500 KB. The bundle target is not yet enforced in CI — eyeball it from `npm run build` output.
+
+**The hero poster owns the first seconds of the connection** (Dec 2026). Two things used to compete with it on the home page:
+- **Below-the-fold images preloaded ahead of it.** `RoomSlideshow` set `priority` on its first slide, and `priority` emits a `<link rel="preload">` in `<head>` — four room, dining and gallery photos were queued before the hero. No slideshow is above the fold, so it carries no `priority`; give `priority` only to an image visible on first paint.
+- **The hero clip.** It is `preload="none"` with no `autoPlay`, and [HeroImage](components/sections/HeroImage.tsx) starts it after window `load`, then runs the warm-then-rewind reveal. The mobile clip is a 2-pass H.264 encode at 1 Mbps, 720×1280 (~1 MB, was 2.5 MB); re-encode a replacement the same way rather than dropping in a camera export.
+
+Fonts are not a lever here: Inter and Cormorant Garamond are variable fonts, so each style is one file whatever weights `app/layout.tsx` lists.
 
 ## Git & Deploy
 

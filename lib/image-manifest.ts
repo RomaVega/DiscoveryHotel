@@ -314,6 +314,6 @@ export const ASSET_VERSIONS: Readonly<Record<string, string>> = {
   "/images/three-bedrooms-pool-villa/pool-villa-twin-bedroom-turndown-candidasa.webp": "77cad8e5",
   "/images/welcome/welcome-garden-path-ocean-candidasa-mobile.webp": "d8e75e83",
   "/images/welcome/welcome-garden-path-ocean-candidasa.webp": "208dc890",
-  "/video/orlowsky-hotel-candidasa-bali-hero-mobile.mp4": "5217ec2d",
+  "/video/orlowsky-hotel-candidasa-bali-hero-mobile.mp4": "efe45350",
   "/video/orlowsky-hotel-candidasa-bali-hero.mp4": "502d2af6"
 };
