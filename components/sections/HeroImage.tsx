@@ -132,14 +132,13 @@ export function HeroImage({ hero }: HeroImageProps) {
 
   const line1Ref = useRef<HTMLSpanElement>(null);
   const line2Ref = useRef<HTMLSpanElement>(null);
-  const line3Ref = useRef<HTMLSpanElement>(null);
-  const { tl } = useLanguage();
+  const { t, tl } = useLanguage();
 
   // Measure all title lines, find the widest, then stretch the narrower ones via letter-spacing.
   // Must wait for the serif webfont — measuring against fallback-font metrics produces wrong widths.
   useLayoutEffect(() => {
     const sync = () => {
-      [line1Ref, line2Ref, line3Ref].forEach(r => { if (r.current) r.current.style.letterSpacing = ""; });
+      [line1Ref, line2Ref].forEach(r => { if (r.current) r.current.style.letterSpacing = ""; });
       const refs = [line1Ref, line2Ref].map(r => r.current).filter(Boolean) as HTMLSpanElement[];
       const widths = refs.map(el => el.getBoundingClientRect().width);
       const max = Math.max(...widths);
@@ -269,13 +268,13 @@ export function HeroImage({ hero }: HeroImageProps) {
             <span ref={line2Ref}>{hero.titleLine2}</span>
           </span>
 
-          {hero.titleLine4 && (
-            <span className="block text-[2.625rem] md:text-[2.625rem] lg:text-[2.875rem] italic font-semibold mt-1 md:mt-2 leading-snug">
-              <span ref={line3Ref}>{hero.titleLine4}</span>
-            </span>
-          )}
-
-          <div className="w-fit mx-auto mt-10 md:mt-10">
+          {/* The name reads top to bottom as one unit — ORLOWSKY / Discovery
+              Candidasa / HOTEL — so HOTEL follows on at the name's own rhythm,
+              and the place goes last, under the stars, as a line of its own.
+              It used to be ORLOWSKY / Discovery Candidasa / Bali, then a gap,
+              then HOTEL: "Bali" read as part of the name and HOTEL as a
+              separate label. */}
+          <div className="w-fit mx-auto mt-4 md:mt-5">
             <span className="block text-xl md:text-xl lg:text-xl tracking-[0.3em] uppercase font-semibold">
               {hero.titleLine3}
             </span>
@@ -295,30 +294,48 @@ export function HeroImage({ hero }: HeroImageProps) {
           </div>
         </h1>
 
-        {/* Subtitle */}
-        <div className="mt-4 flex flex-col items-center gap-2">
-          <p className="font-sans font-light text-sm md:text-sm tracking-[0.2em] uppercase text-white/95 text-shadow-strong">
-            Cottages &amp; Villas
-          </p>
-          <p className="font-sans font-light text-xs md:text-xs tracking-[0.18em] uppercase text-white/80 text-shadow-strong">
-            Bar&nbsp;·&nbsp;Restaurant&nbsp;·&nbsp;Ayurvedic Spa
-          </p>
+        {/* Location — localized, unlike the name above it. Inter 400, not the
+            300 it used to be: white on a moving video at 14px. The tracking
+            steps down on narrow phones so the Russian line stays on one line
+            (313px at 0.2em; 299px at 0.16em fits 360, 264px at 13px/0.12em
+            fits 320). */}
+        <p className="mt-6 font-sans font-normal text-[13px] tracking-[0.12em] min-[360px]:text-sm min-[360px]:tracking-[0.16em] min-[400px]:tracking-[0.2em] uppercase text-white/95 text-shadow-strong">
+          {t(hero.subtitle)}
+        </p>
+
+        {/* What the hotel is and what is on site. Set apart from the location
+            by typeface, not a rule: the location is a label (Inter caps), this
+            describes the place, so it takes the name's italic serif in normal
+            case — the same voice as "Discovery Candidasa". Both lines used to
+            be Inter caps like the location and read as one list with it (and
+            were hard-coded English, on /ru too). "Cottages & Villas" is
+            Cormorant 700 italic at 26px, from the --font-serif-bold instance:
+            at 600 and 20px it was hard to read over the video, and 700 alone
+            barely shows at that size. */}
+        <div className="mt-5 flex flex-col items-center gap-0.5 font-serif italic font-semibold tracking-[0.02em] text-white text-shadow-strong">
+          <p className="text-[1.625rem] leading-snug font-[family-name:var(--font-serif-bold)] font-bold">{t(hero.tagline)}</p>
+          <p className="text-lg">{t(hero.facilities)}</p>
         </div>
 
-        {/* CTA. The shared BookNowButton, not a bespoke ghost button: the
-            old one was white `font-light` 11px on `bg-black/15`, i.e. white
-            text on whatever the video happened to be showing. Measured against
-            the playing hero it ran between 1.32:1 and 2.66:1 — under half the
-            4.5:1 AA needs, and invisible over the bright frames. An opaque fill
-            makes the contrast independent of the frame behind it, and its white
-            keyline is the part built for floating over photography.
+        {/* CTA. The site's solid Book Now pill, one size up from the navbar's:
+            it is the page's main call to action. It was an outlined button on
+            a black/30 scrim until Nov 2026, kept quiet so the video showed
+            through; the owner wanted it to invite the click. The opaque fill
+            also makes the label's contrast independent of the frame behind it
+            (charcoal on the teal, 7.2:1+), and its white keyline is the part
+            built for floating over photography.
 
-            Positioning only is passed in. Centred in the gap between the
-            subtitle and the scroll arrow: the subtitle sits a fixed distance
-            from the viewport's midline and the arrow is pinned to the bottom,
-            so that gap's midpoint works out to 75% of viewport height plus a
-            constant — which holds at any height, unlike a fixed margin. */}
-        <BookNowButton location="hero" variant="ghost" className="absolute left-1/2 top-[calc(75%+72px)] md:top-[calc(75%+55px)] -translate-x-1/2 -translate-y-1/2 whitespace-nowrap" />
+            Positioning only, plus the size. Centred in the gap between the
+            text and the scroll arrow: the text sits a fixed distance from the
+            viewport's midline and the arrow is pinned to the bottom, so that
+            gap's midpoint works out to 75% of viewport height plus a constant,
+            which holds at any height, unlike a fixed margin. The constant
+            depends on the text block's height, so it changes where the block
+            does: below 375px "Discovery Candidasa" takes two lines, and from md
+            and again from lg the type is larger. Measured Nov 2026; re-measure
+            if the block changes. Below 360px (a 320x568 phone) the larger pill
+            left 3px above it, so it drops back to the standard size there. */}
+        <BookNowButton location="hero" className="absolute left-1/2 top-[calc(75%+84px)] min-[375px]:top-[calc(75%+70px)] md:top-[calc(75%+46px)] lg:top-[calc(75%+52px)] -translate-x-1/2 -translate-y-1/2 whitespace-nowrap px-10 py-3.5 text-base max-[359px]:px-8 max-[359px]:py-3 max-[359px]:text-sm" />
       </div>
 
       {/* Scroll indicator */}

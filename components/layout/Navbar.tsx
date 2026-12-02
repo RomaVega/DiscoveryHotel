@@ -29,8 +29,10 @@ function BrandText({ onClick }: { onClick?: () => void }) {
       // Scales down instead of colliding with the absolutely-positioned logo and
       // hamburger: at high OS display scaling the CSS viewport gets narrow enough
       // that a fixed 17px wordmark runs under both. Capped at 17px from 500px up,
-      // so nothing changes on a normal phone or desktop.
-      className="block font-serif font-semibold text-black tracking-[0.06em] min-[400px]:tracking-widest uppercase leading-tight text-[clamp(0.6875rem,3.4vw,17px)] text-center"
+      // so nothing changes on a normal phone or desktop. Cormorant 700 (the
+      // --font-serif-bold instance): at 600 the small caps read thin (owner,
+      // Nov 2026).
+      className="block font-[family-name:var(--font-serif-bold)] font-bold text-black tracking-[0.06em] min-[400px]:tracking-widest uppercase leading-tight text-[clamp(0.6875rem,3.4vw,17px)] text-center"
       // The hotel's name is a proper noun. Without this, Edge's translator
       // renders it "Открытие Орловского" for Russian visitors.
       translate="no"
@@ -277,19 +279,23 @@ export function Navbar({ alwaysVisible = false, scrollThreshold = 80, brandAfter
             </li>
           </ul>
 
-          {/* Mobile right side — hamburger absolute so brand stays centered */}
+          {/* Mobile right side — hamburger absolute so brand stays centered.
+              Over the hero it is full white with a heavier stroke and a tight
+              dark shadow: it used to be thin lines at 40% opacity, which
+              vanished into bright frames of the hero video (owner, Nov 2026;
+              a dark disc behind it was tried and rejected). 44px tap target. */}
           <div className="lg:hidden absolute right-8 top-1/2 -translate-y-1/2">
             <button
               className={cn(
-                "p-2 -mr-2 focus-visible:ring-2 focus-visible:ring-brand-teal transition-all duration-300",
+                "flex size-11 items-center justify-center -mr-2.5 focus-visible:ring-2 focus-visible:ring-brand-teal transition-[color,filter] duration-300",
                 scrolled
-                  ? "text-charcoal opacity-100"
-                  : "text-white drop-shadow-[0_1px_3px_rgba(0,0,0,0.5)] opacity-40"
+                  ? "text-charcoal"
+                  : "text-white [filter:drop-shadow(0_0_1px_rgba(0,0,0,0.8))_drop-shadow(0_1px_4px_rgba(0,0,0,0.6))]"
               )}
               aria-label="Open menu"
               onClick={() => setMenuOpen(true)}
             >
-              <Menu size={24} />
+              <Menu size={28} strokeWidth={2.5} />
             </button>
           </div>
         </nav>
@@ -306,7 +312,7 @@ export function Navbar({ alwaysVisible = false, scrollThreshold = 80, brandAfter
             transition={{ duration: 0.35, ease: "easeInOut" }}
           >
             {/* Header row — identical to navbar */}
-            <div className="relative flex items-center justify-center px-8 py-3 border-b border-charcoal/10 shrink-0">
+            <div className="relative flex items-center justify-center px-8 py-3 border-b border-charcoal/20 shrink-0">
               <BrandLogo onClick={handleBrandClick} />
               <div className="flex-1 min-w-0 px-14 text-center">
                 <BrandText onClick={handleBrandClick} />
@@ -361,7 +367,9 @@ export function Navbar({ alwaysVisible = false, scrollThreshold = 80, brandAfter
                     </Link>
                     {/* between items only — a rule after the last one dangles,
                         since the first item has none above it */}
-                    {i < links.length - 1 && <div className="h-px bg-charcoal/10" />}
+                    {/* Fades out at both ends: a hard-edged full-width rule read like a
+                        table (owner, Nov 2026); gold variants were tried and rejected. */}
+                    {i < links.length - 1 && <div className="h-px opacity-30 bg-[linear-gradient(90deg,transparent,var(--color-charcoal)_30%,var(--color-charcoal)_70%,transparent)]" />}
                   </m.div>
                 ))}
               </div>

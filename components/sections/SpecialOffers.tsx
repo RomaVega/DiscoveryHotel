@@ -4,6 +4,7 @@ import Image from "next/image";
 import { FadeIn } from "@/components/common/FadeIn";
 import { SectionHeading } from "@/components/common/SectionHeading";
 import { SecondaryButton } from "@/components/common/SecondaryButton";
+import { TextLink } from "@/components/common/TextLink";
 import type { Offer, OffersData } from "@/lib/types";
 import { useLanguage } from "@/lib/language-context";
 import { buildWhatsAppUrl } from "@/lib/whatsapp";
@@ -68,9 +69,17 @@ export function SpecialOffers({ data, hideHeading }: SpecialOffersProps) {
                   <h3 className="font-sans text-lg font-normal text-charcoal">
                     {t(offer.title)}
                   </h3>
-                  <p className="mt-2 text-stone leading-relaxed flex-1">
+                  <p className={`mt-2 text-stone leading-relaxed ${offer.link ? "" : "flex-1"}`}>
                     {t(offer.description)}
                   </p>
+                  {/* The card's own button goes to WhatsApp, so the page that
+                      explains the offer (a race guide) is a separate text link.
+                      flex-1 moves here so the footer still pins to the bottom. */}
+                  {offer.link && (
+                    <div className="flex-1">
+                      <TextLink href={offer.link.href} className="mt-3">{t(offer.link.label)}</TextLink>
+                    </div>
+                  )}
                   {/* Footer mirrors the spa treatment row: the price and the CTA
                       sit on one baseline instead of stacking, so the two things
                       a guest actually decides on are adjacent. flex-1 on the
@@ -95,7 +104,7 @@ export function SpecialOffers({ data, hideHeading }: SpecialOffersProps) {
                         </p>
                       )}
                     </div>
-                    <div className="flex justify-center sm:block">
+                    <div data-hides-booking-bar className="flex justify-center sm:block">
                       <SecondaryButton
                         href={enquiryUrl(offer)}
                         external

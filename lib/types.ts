@@ -18,8 +18,12 @@ export interface HeroData {
   titleLine1: string;
   titleLine2: string;
   titleLine3: string;
-  titleLine4?: string;
+  /** The location line under the stars: "Candidasa · East Bali". */
   subtitle: LocalizedString;
+  /** What the hotel is, under the location: "Cottages & Villas". */
+  tagline: LocalizedString;
+  /** What is on site, the last line: "Bar · Restaurant · Ayurvedic Spa". */
+  facilities: LocalizedString;
   image: string;
   imageMobile?: string;
   imagePoster?: string;
@@ -124,6 +128,9 @@ export interface Offer {
   /** Promo code shown on the card and carried into the WhatsApp enquiry, so
       reception sees it whether or not the booking engine knows about it. */
   code?: string;
+  /** A page that tells the rest of the story — the race guide behind a race
+      offer. Shown on the card as a text link under the description. */
+  link?: PageLink;
 }
 
 export interface OffersData {

@@ -41,7 +41,7 @@ export type CtaLocation =
   | "navbar"
   /** The mobile menu drawer. */
   | "drawer"
-  /** The home page hero's ghost button. */
+  /** The home page hero's button. */
   | "hero"
   /**
    * A per-offer CTA in `SpecialOffers` (home section and `/offers`). Opens
