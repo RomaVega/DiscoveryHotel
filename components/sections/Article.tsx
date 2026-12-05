@@ -17,6 +17,8 @@ interface ArticleProps {
   strings: BlogStrings;
   /** The live offer `[[offer]]` places in the prose — `null` renders nothing there. */
   offer: Offer | null;
+  /** The "← All posts" link at the foot — pointless while this is the only post in its locale. */
+  showAllPosts: boolean;
 }
 
 const FOCUS = "focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-brand-teal focus-visible:ring-offset-2 rounded-sm";
@@ -62,7 +64,7 @@ function EventDate({ event, locale }: { event: BlogEvent; locale: Locale }) {
  * characters a line at 18px); photos step out of it, and blocks named in
  * `bleed` span the page.
  */
-export function Article({ post, strings, offer }: ArticleProps) {
+export function Article({ post, strings, offer, showAllPosts }: ArticleProps) {
   const s = strings.blog;
   const toc = tableOfContents(lexMarkdown(post.body));
   const published = formatPostDate(post.published, post.locale);
@@ -232,11 +234,13 @@ export function Article({ post, strings, offer }: ArticleProps) {
           </section>
         )}
 
-        <p className="mt-12 font-sans text-sm">
-          <LocalizedLink href="/blog" className={`font-semibold text-accent-text ${CRUMB_LINK} underline`}>
-            ← {s.allPosts}
-          </LocalizedLink>
-        </p>
+        {showAllPosts && (
+          <p className="mt-12 font-sans text-sm">
+            <LocalizedLink href="/blog" className={`font-semibold text-accent-text ${CRUMB_LINK} underline`}>
+              ← {s.allPosts}
+            </LocalizedLink>
+          </p>
+        )}
       </div>
     </article>
   );
