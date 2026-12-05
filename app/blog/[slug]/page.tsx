@@ -1,7 +1,7 @@
 import { InnerPageLayout } from "@/components/layout/InnerPageLayout";
 import { Article } from "@/components/sections/Article";
 import { PostCtaBand } from "@/components/sections/PostCtaBand";
-import { blogStrings, getPost, postStaticParams } from "@/lib/blog";
+import { blogStrings, getPost, getPosts, postStaticParams } from "@/lib/blog";
 import { postCta, postMetadata, postStructuredData } from "@/lib/blog-meta";
 import { getActiveOffer, getContactData, getHomePageData } from "@/lib/content";
 import { JsonLd } from "@/lib/jsonld";
@@ -35,7 +35,7 @@ export default async function BlogPostPage({ params }: Props) {
   return (
     <InnerPageLayout contact={contact} bookingCta={cta?.floatingButton} hideFloatingWhileScrollingDown>
       <JsonLd data={postStructuredData(slug, LOCALE)} />
-      <Article post={post} strings={strings} offer={offer} />
+      <Article post={post} strings={strings} offer={offer} showAllPosts={getPosts(LOCALE).length > 1} />
       <PostCtaBand cta={cta} fallback={bookingCta} strings={strings} />
     </InnerPageLayout>
   );

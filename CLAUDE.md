@@ -275,7 +275,7 @@ Posts live in `content/blog/<slug>.<en|ru>.md`: YAML frontmatter, validated by `
 - **FAQ.** Rendered by `Article` as native `<details name="post-faq">` cards: one open at a time, no JavaScript, answers kept in the HTML (search engines and find-in-page see them). Don't port the /faq page's `useState` + `AnimatePresence` accordion here — it unmounts closed answers and animates height.
 - **Key facts.** `keyFacts` is the box under the hero: label/value rows plus any number of `links` (registration, official site, socials).
 - **SEO.** Title and description come from the frontmatter (`metaTitle` carries the brand once — `check-titles.js`). hreflang is emitted only when the same slug exists in both languages; a lone post has a canonical and nothing else. Sitemap entries use each post's own `updated` date, not `LAST_CONTENT_UPDATE`. JSON-LD is `BlogPosting` + breadcrumbs, plus `FAQPage` when the post has `faq` — Google ended FAQ rich results in May 2026, so that earns nothing visible in Google; it stays for other readers of the markup. **Never add `Event` markup for an event the hotel does not organise** — Google ties event results to the organiser's page and ticket link.
-- **Linking in.** `RelatedPosts` on `/location` and `/experiences` shows posts tagged `east-bali`; the footer's Explore list links `/blog`. Not in the main navbar until there are enough posts to justify it.
+- **Linking in.** `RelatedPosts` on `/location` and `/experiences` shows posts tagged `east-bali`; the footer's Explore list links `/blog`. The "← All posts" link at the foot of a post shows only once its locale has a second published post. Not in the main navbar until there are enough posts to justify it.
 
 ## Environment Variables
 
