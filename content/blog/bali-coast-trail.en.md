@@ -4,8 +4,8 @@ metaTitle: "Bali Coast Trail 2026: Race Guide & Where to Stay | Orlowsky Discove
 description: "Dates, distances, start times, entry fees and the weekend schedule for the Bali Coast Trail, 12–13 December 2026 in Candidasa, plus where to stay near the start."
 excerpt: "Race weekend in Candidasa, explained: the four distances and who each one suits, the schedule, getting here, December trail conditions, and staying a 10-minute walk from the start line."
 published: "2026-10-22"
-updated: "2026-12-06"
-factsChecked: "2026-12-06"
+updated: "2026-12-07"
+factsChecked: "2026-12-07"
 author: "the Orlowsky Discovery team in Candidasa"
 hero:
   src: /images/blog/blog-bali-coast-trail-temple-gate-agung.webp
@@ -133,7 +133,7 @@ faq:
   - q: "Is the 7K suitable for beginners?"
     a: "It is billed as the family-friendly distance: a short loop on the beach and coastal paths with 340 m of climbing and a three-hour cut-off. Runners must be 18 on race day, or have a parent's or guardian's permission."
   - q: "Can I get a refund if I can't race?"
-    a: "No. Refunds and cancellations are not allowed, but you can transfer your bib to another runner for an IDR 200,000 fee. The transfer deadline has not been announced yet."
+    a: "Not normally. The rules say refunds and cancellations are not allowed under any circumstances, but you can transfer your bib to another runner for an IDR 200,000 fee. The transfer deadline has not been announced yet. The one exception is in the section on race cancellation: if the race is shortened or cancelled after an earthquake, flood or other disaster, the organiser decides whether to refund and how much."
 ---
 
 The Bali Coast Trail is a trail race through the east of the island: along the coast, up through villages, plantations and rice terraces in the hills of Karangasem, and back down to the sea. Race weekend is **12–13 December 2026**, and every distance starts and finishes in **Candidasa**, the quiet seaside village where our hotel sits.
@@ -291,12 +291,13 @@ Supporters get a good weekend out of it too. The long races fill most of Saturda
 
 ## Before you book: what to double-check
 
-The race site is still filling in, and a few details are missing or disagree between pages. As of 6 December 2026:
+The race site is still filling in, and a few details are missing or disagree between pages. As of 7 December 2026:
 
 - **7K start time:** 05:30 on the 7K and home pages, 06:00 on the schedule (whose 09:00 cut-off is counted from 06:00).
 - **50K drop bag:** the drop bag and medical support at km 27 are no longer on the 50K page.
 - **Race pack collection:** the schedule lists dates and times, but the venue details and what to bring are still marked "coming soon". So is the section on collecting someone else's pack.
 - **7K cup:** until early December the 7K gear list included a foldable cup; the gear table now marks it "not required". Ask at the 7K briefing whether the water station has cups.
+- **Refunds:** the rules say no refunds "under any circumstances", but the race-cancellation section leaves refunds to the organiser after a disaster.
 - **Downloads:** the GPX tracks are out, but the race guide, waiver, PAR-Q health questionnaire and the letter of authorisation for collecting someone else's pack are still "coming soon".
 
 We'll update this guide as the official pages fill in. For anything that affects your race, the [official site](https://balicoasttrail.com/) and the organiser's Instagram, [@balicoasttrail](https://www.instagram.com/balicoasttrail/), have the final word.
