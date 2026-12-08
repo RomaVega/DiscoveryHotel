@@ -4,8 +4,8 @@ metaTitle: "Bali Coast Trail 2026: Race Guide & Where to Stay | Orlowsky Discove
 description: "Dates, distances, start times, entry fees and the weekend schedule for the Bali Coast Trail, 12–13 December 2026 in Candidasa, plus where to stay near the start."
 excerpt: "Race weekend in Candidasa, explained: the four distances and who each one suits, the schedule, getting here, December trail conditions, and staying a 10-minute walk from the start line."
 published: "2026-10-22"
-updated: "2026-12-08"
-factsChecked: "2026-12-08"
+updated: "2026-12-09"
+factsChecked: "2026-12-09"
 author: "the Orlowsky Discovery team in Candidasa"
 hero:
   src: /images/blog/blog-bali-coast-trail-temple-gate-agung.webp
@@ -93,7 +93,7 @@ races:
 schedule:
   - date: "2026-12-09"
     items:
-      - { time: "12:00–20:00", what: "Race pack collection in Denpasar" }
+      - { time: "12:00–20:00", what: "Race pack collection at Kebon Vintage, Denpasar" }
   - date: "2026-12-11"
     items:
       - { time: "12:00–20:00", what: "Race pack collection at the venue in Candidasa" }
@@ -123,7 +123,9 @@ cta:
   floating: "Book with\n15% Off"
 faq:
   - q: "When is the Bali Coast Trail 2026?"
-    a: "Race weekend is 12–13 December 2026. The 50K and 30K run on Saturday 12 December, the 15K and 7K on Sunday 13 December. Race packs can be collected in Denpasar on Wednesday 9 December, or at the race venue in Candidasa on Friday 11 and Saturday 12 December."
+    a: "Race weekend is 12–13 December 2026. The 50K and 30K run on Saturday 12 December, the 15K and 7K on Sunday 13 December. Race packs can be collected at Kebon Vintage in Denpasar on Wednesday 9 December, or in Candidasa on Friday 11 and Saturday 12 December, 12:00–20:00 each day."
+  - q: "What do I need to collect my race pack?"
+    a: "First, upload a photo of each mandatory gear item on app.balitrailrunning.com, between 4 and 12 December. The approval email is your QR code for collection. Bring that email, a valid ID such as your passport, a health certificate issued no more than 7 days before the event, and the signed waiver and PAR-Q from the organiser's downloads page. You must collect your own pack: nobody else can collect it for you unless you don't start."
   - q: "Where does the race start and finish?"
     a: "All four distances start and finish at Rest Area Candi Dasa in Candidasa, in the Karangasem regency of East Bali. It is about an hour and a half by car from Ngurah Rai airport, and a 10-minute walk from Orlowsky Discovery Hotel."
   - q: "Can foreigners enter, and how much does it cost?"
@@ -172,13 +174,28 @@ All times are Bali time (WITA, UTC+8).
 
 > **Check the 7K start time.** The schedule page says 06:00, but the 7K page and the home page say 05:30. The schedule's 7K cut-off, 09:00, is three hours after a 06:00 start. Confirm in the race briefing or on the official site before Sunday.
 
+## Race pack collection: what to bring
+
+Collection is 12:00–20:00 (Bali time) on all three days: Wednesday 9 December at Kebon Vintage in Denpasar, and Friday 11 and Saturday 12 December in Candidasa. **Before you go, upload your gear photos.** On the Race Kits page at [app.balitrailrunning.com](https://app.balitrailrunning.com/), find Bali Coast Trail 2026, tap Upload Race Kits and upload one clear photo of each mandatory gear item, each under 2 MB. Uploads are open 4–12 December. Once your photos are approved you get an email, and that email is your QR code for collection.
+
+Then bring:
+
+- [ ] the approval email with the QR code, on your phone or printed
+- [ ] a valid ID: passport, KTP, driving licence, KITAS or student card
+- [ ] a health certificate issued no more than 7 days before the event
+- [ ] the waiver and PAR-Q health questionnaire, printed, filled in and signed, from the [downloads page](https://balicoasttrail.com/race-info/downloads)
+
+The health certificate is the item visiting runners are most likely to miss. Get it in the week before your race, at home or from a clinic in Bali.
+
+You must collect your own pack: nobody can collect it for you. The only exception is if you don't start. Then a representative can collect it after the race, with the letter of authorisation (Surat Kuasa) from the downloads page, or the organiser can ship it to you until 31 December for IDR 100,000 plus postage. If you can't make the opening hours, you can book a pickup at another time for an extra IDR 100,000. Arrange both through the race pack WhatsApp number on the [collection page](https://balicoasttrail.com/race-info/race-pack-collection).
+
 ## Getting to Candidasa
 
 ![Candidasa bay: fishing boats on calm turquoise water below the green coastal hills of Karangasem](/images/gallery/candidasa-bay-coastline-fishing-boats-east-bali.webp "Candidasa, where every distance starts and finishes")
 
 Candidasa is on the east coast, about an hour and a half by car from Ngurah Rai International Airport, more on a busy Friday afternoon. The simplest way in is a private car: we run [airport transfers](/transfer) at fixed prices, any time of day. Once you are here, a scooter or a car makes the rest of East Bali easy. See [car and scooter rental](/experiences/car-bike-rental).
 
-If you are flying in for the race, plan the race pack around your arrival. Collecting on Wednesday means being in Denpasar. Most visiting runners will find it easier to collect at the venue on Friday, the day before the long races.
+If you are flying in for the race, plan the race pack around your arrival. Collecting on Wednesday means being at Kebon Vintage in Denpasar. Most visiting runners will find it easier to collect at the venue on Friday, the day before the long races.
 
 ## Where to stay: a 10-minute walk from the start
 
@@ -204,7 +221,7 @@ The 50K starts in full darkness, so you'll need a working headlamp with spare ba
 
 ## Mandatory gear
 
-Each distance has its own list, published on the [gear page](https://balicoasttrail.com/race-info/mandatory-gear). The lists grow with the distance: the 7K asks for six items, the 50K for fourteen. Mandatory items stay with you for the whole race. The GPX tracks for all four distances are on the organiser's [downloads page](https://balicoasttrail.com/race-info/downloads), along with the liability waiver every runner reads and signs before racing.
+Each distance has its own list, published on the [gear page](https://balicoasttrail.com/race-info/mandatory-gear). The lists grow with the distance: the 7K asks for six items, the 50K for fourteen. Mandatory items stay with you for the whole race. The GPX tracks for all four distances are on the organiser's [downloads page](https://balicoasttrail.com/race-info/downloads), along with the liability waiver and PAR-Q you sign and bring to race pack collection. You also photograph every mandatory item and upload the photos before you collect your pack (see "Race pack collection" above).
 
 ### 50K
 
@@ -291,13 +308,14 @@ Supporters get a good weekend out of it too. The long races fill most of Saturda
 
 ## Before you book: what to double-check
 
-The race site is still filling in, and a few details are missing or disagree between pages. As of 8 December 2026:
+The race site is still filling in, and a few details are missing or disagree between pages. As of 9 December 2026:
 
 - **7K start time:** 05:30 on the 7K and home pages, 06:00 on the schedule (whose 09:00 cut-off is counted from 06:00).
 - **50K drop bag:** the drop bag and medical support at km 27 are no longer on the 50K page.
-- **Race pack collection:** the schedule lists dates and times, but the venue details and what to bring are still marked "coming soon". So is the section on collecting someone else's pack.
+- **Health certificate date:** it must be issued "no more than 7 days before the event", but the page doesn't say whether that is counted from race day or from your collection day. If you are collecting early, ask the organiser.
 - **7K cup:** until early December the 7K gear list included a foldable cup; the gear table now marks it "not required". Ask at the 7K briefing whether the water station has cups.
 - **Refunds:** the rules say no refunds "under any circumstances", but the race-cancellation section leaves refunds to the organiser after a disaster.
-- **Downloads:** the GPX tracks and the waiver are out, but the race guide, PAR-Q health questionnaire and the letter of authorisation for collecting someone else's pack are still "coming soon". The downloads page doesn't say when or where the signed waiver is handed in.
+- **Downloads:** the GPX tracks, waiver, PAR-Q and letter of authorisation are out, but the race guide is still "coming soon".
+- **Bib transfer:** the IDR 200,000 transfer fee is set, but the deadline has not been announced.
 
 We'll update this guide as the official pages fill in. For anything that affects your race, the [official site](https://balicoasttrail.com/) and the organiser's Instagram, [@balicoasttrail](https://www.instagram.com/balicoasttrail/), have the final word.
