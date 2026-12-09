@@ -3,6 +3,7 @@
 import { useEffect, useRef, useCallback, useState } from "react";
 import type { ResolvedReview } from "@/lib/types";
 import { useLanguage } from "@/lib/language-context";
+import { SecondaryButton } from "@/components/common/SecondaryButton";
 
 interface ReviewScrollerProps {
   reviews: ResolvedReview[];
@@ -12,7 +13,7 @@ interface ReviewScrollerProps {
 
 /**
  * Cards rendered into the static HTML. The track is decorative (aria-hidden) and
- * its data already ships in the RSC payload, so server-rendering all 51 twice
+ * its data already ships in the RSC payload, so server-rendering every card twice
  * duplicated ~150 KB for no gain. A short slice keeps the track at its true
  * height from first paint — avoiding layout shift for the sections below — and
  * leaves something visible if JS never runs. The rest arrive on mount.
@@ -37,12 +38,6 @@ function IconSprite() {
           strokeLinejoin="round"
         />
       </symbol>
-      <symbol id="rs-google" viewBox="0 0 18 18">
-        <path d="M17.64 9.2c0-.637-.057-1.251-.164-1.84H9v3.481h4.844c-.209 1.125-.843 2.078-1.796 2.717v2.258h2.908c1.702-1.567 2.684-3.875 2.684-6.615z" fill="#4285F4"/>
-        <path d="M9 18c2.43 0 4.467-.806 5.956-2.18l-2.908-2.259c-.806.54-1.837.86-3.048.86-2.344 0-4.328-1.584-5.036-3.711H.957v2.332C2.438 15.983 5.482 18 9 18z" fill="#34A853"/>
-        <path d="M3.964 10.71A5.41 5.41 0 0 1 3.682 9c0-.593.102-1.17.282-1.71V4.958H.957A8.996 8.996 0 0 0 0 9c0 1.452.348 2.827.957 4.042l3.007-2.332z" fill="#FBBC05"/>
-        <path d="M9 3.58c1.321 0 2.508.454 3.44 1.345l2.582-2.58C13.463.891 11.426 0 9 0 5.482 0 2.438 2.017.957 4.958L3.964 6.29C4.672 4.163 6.656 3.58 9 3.58z" fill="#EA4335"/>
-      </symbol>
     </svg>
   );
 }
@@ -56,56 +51,33 @@ function StarIcon({ className }: { className: string }) {
   );
 }
 
-function SourceBadge({ source }: { source: ResolvedReview["source"] }) {
-  if (source === "booking") {
-    return (
-      <span className="inline-flex items-center gap-1 font-sans text-[10px] font-semibold tracking-wide text-[#003580]">
-        <span className="w-3.5 h-3.5 rounded-sm bg-[#003580] flex items-center justify-center shrink-0">
-          <span className="text-white font-bold" style={{ fontSize: 8, lineHeight: 1 }}>B</span>
-        </span>
-        Booking.com
-      </span>
-    );
-  }
-  return (
-    <span className="inline-flex items-center gap-1 font-sans text-[10px] font-semibold tracking-wide text-[#4285F4]">
-      <svg width="14" height="14" viewBox="0 0 18 18" aria-hidden="true">
-        <use href="#rs-google" />
-      </svg>
-      Google
-    </span>
-  );
-}
-
 function ReviewCard({ review }: { review: ResolvedReview }) {
-  const { author, text } = review;
-
   return (
     <article
       className="shrink-0 w-72 bg-ivory rounded-md border border-charcoal/8 px-6 py-5 flex flex-col gap-3 select-none"
-      aria-label={`Review by ${author}`}
+      aria-label={`Review by ${review.author}`}
     >
-      <div className="flex gap-0.5" aria-label={`${review.rating} out of 5 stars`}>
-        {Array.from({ length: 5 }).map((_, i) => (
-          <StarIcon
-            key={i}
-            className={i < review.rating ? "text-logo-gold fill-logo-gold" : "text-charcoal/15 fill-charcoal/15"}
-          />
-        ))}
+      {/* The platform's own score on its own scale — 9.6 / 10 on Booking.com,
+          5 / 5 on Google — rather than everything squeezed into five stars. */}
+      <div className="flex items-center justify-between gap-2">
+        <span className="inline-flex items-center gap-1.5 font-sans text-sm font-semibold text-charcoal">
+          <StarIcon className="text-logo-gold fill-logo-gold" />
+          {review.score}
+          <span className="font-normal text-stone">/ {review.scale}</span>
+        </span>
+        <span className="font-sans text-[11px] font-semibold tracking-wide text-accent-text">{review.platformName}</span>
       </div>
 
-      <p className="font-sans text-[13px] leading-relaxed text-charcoal/80 line-clamp-4">
-        &ldquo;{text}&rdquo;
+      <p className="font-sans text-[13px] leading-relaxed text-charcoal/80 line-clamp-5">
+        &ldquo;{review.text}&rdquo;
       </p>
 
-      <div className="flex items-end justify-between gap-2 pt-1 border-t border-charcoal/8">
-        <div className="min-w-0">
-          <p className="font-sans text-xs font-semibold text-charcoal truncate">{author}</p>
-          {review.country && (
-            <p className="font-sans text-[10px] text-stone/70 mt-0.5 truncate">{review.country} · {review.date}</p>
-          )}
-        </div>
-        <SourceBadge source={review.source} />
+      <div className="mt-auto pt-2 border-t border-charcoal/8 min-w-0">
+        <p className="font-sans text-xs font-semibold text-charcoal truncate">{review.author}</p>
+        {review.meta && <p className="font-sans text-[11px] text-stone mt-0.5 truncate">{review.meta}</p>}
+        {review.translatedFrom && (
+          <p className="font-sans text-[11px] italic text-stone mt-0.5 truncate">{review.translatedFrom}</p>
+        )}
       </div>
     </article>
   );
@@ -271,15 +243,15 @@ export function ReviewScroller({ reviews, children }: ReviewScrollerProps) {
         aria-hidden="true"
       >
         <div ref={setRef} className="flex gap-5 shrink-0 pr-5">
-          {cards.map((review, i) => (
-            <ReviewCard key={i} review={review} />
+          {cards.map((review) => (
+            <ReviewCard key={review.id} review={review} />
           ))}
         </div>
         {/* Second set only exists to make the loop seamless — no point before hydration */}
         {full && (
           <div className="flex gap-5 shrink-0 pr-5">
-            {cards.map((review, i) => (
-              <ReviewCard key={`dup-${i}`} review={review} />
+            {cards.map((review) => (
+              <ReviewCard key={`dup-${review.id}`} review={review} />
             ))}
           </div>
         )}
@@ -288,12 +260,17 @@ export function ReviewScroller({ reviews, children }: ReviewScrollerProps) {
       {/* Screen-reader accessible static list — always the full set, since the
           track above is aria-hidden and this is the section's real content */}
       <ul className="sr-only">
-        {reviews.map((review, i) => (
-          <li key={i}>
-            {review.author}, {review.rating}/5: {review.text}
+        {reviews.map((review) => (
+          <li key={review.id}>
+            {review.author}, {review.platformName} {review.score}/{review.scale}: {review.text}
           </li>
         ))}
       </ul>
+
+      {/* The full page: real reviews copied word for word, with their sources. */}
+      <div className="mt-10 text-center">
+        <SecondaryButton href="/reviews">{tl.guestReviews.readAll}</SecondaryButton>
+      </div>
     </section>
   );
 }

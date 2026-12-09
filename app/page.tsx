@@ -1,4 +1,4 @@
-import { getHomePageData, getContactData, getReviews, getRatingAggregates } from "@/lib/content";
+import { getHomePageData, getContactData, getRatingAggregates } from "@/lib/content";
 import { RatingSummary } from "@/components/sections/RatingSummary";
 import { Navbar } from "@/components/layout/Navbar";
 import { Footer } from "@/components/layout/Footer";
@@ -13,6 +13,7 @@ import { Experiences } from "@/components/sections/Experiences";
 import { SpecialOffers } from "@/components/sections/SpecialOffers";
 import { GalleryPreview } from "@/components/sections/GalleryPreview";
 import { ReviewScroller } from "@/components/sections/ReviewScroller";
+import { getStripReviews } from "@/lib/guest-reviews";
 import { BookingCta } from "@/components/sections/BookingCta";
 import { BookDirectPerks } from "@/components/sections/BookDirect";
 import { MapLocation } from "@/components/sections/MapLocation";
@@ -40,7 +41,7 @@ const C = {
 export default function HomePage() {
   const data = getHomePageData();
   const contact = getContactData();
-  const reviews = getReviews("en");
+  const reviews = getStripReviews("en");
   const aggregates = getRatingAggregates();
 
   return (

@@ -75,6 +75,7 @@
       "experiences": "Впечатления",
       "offers": "Акции",
       "gallery": "Галерея",
+      "reviews": "Отзывы",
       "about": "О Нас",
       "location": "Расположение",
       "transfer": "Трансфер",
@@ -162,7 +163,7 @@
     "label": "Отзывы",
     "heading": "Что Гости Думают\nна Самом Деле",
     "verifiedOn": "Оценки Проверены:",
-    "selectedNote": "Избранные отзывы с Booking.com и Google",
+    "selectedNote": "Настоящие отзывы гостей — слово в слово с Google, Booking.com и Agoda",
     "opensInNewTab": "откроется в новой вкладке",
     "reviewPlurals": {
       "one": "отзыв",
@@ -217,5 +218,44 @@
   },
   "rooms": {
     "taxIncluded": "Налоги и сборы включены"
+  },
+  "guestReviews": {
+    "filterAria": "Показать отзывы с площадки",
+    "all": "Все",
+    "outOf": "из",
+    "disliked": "Не понравилось",
+    "reply": "Ответ отеля",
+    "translatedFrom": {
+      "en": "Перевод с английского",
+      "ru": "Перевод с русского",
+      "de": "Перевод с немецкого"
+    },
+    "showOriginal": "Показать оригинал",
+    "stayed": "Проживание: {date}",
+    "reviewedIn": "Отзыв оставлен в {date} году",
+    "readOn": "Читать на {platform}",
+    "readAll": "Читать отзывы гостей",
+    "countries": {
+      "Australia": "Австралия",
+      "Germany": "Германия",
+      "Indonesia": "Индонезия",
+      "Lithuania": "Литва",
+      "Poland": "Польша",
+      "Russia": "Россия",
+      "Singapore": "Сингапур",
+      "United Kingdom": "Великобритания"
+    },
+    "travellerTypes": {
+      "family": "Семья",
+      "family-young-children": "Семья с маленькими детьми",
+      "couple": "Пара",
+      "group": "Группа",
+      "solo": "Один"
+    },
+    "rooms": {
+      "deluxe-cottage": "Коттедж Делюкс",
+      "two-bedroom-villa": "Вилла с двумя спальнями",
+      "three-bedroom-villa": "Вилла с тремя спальнями"
+    }
   }
 }
