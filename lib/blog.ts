@@ -219,6 +219,33 @@ export interface DateParts {
   year: string;
 }
 
+/**
+ * Today's date in Bali (Asia/Makassar, UTC+8) as YYYY-MM-DD — the hotel's
+ * calendar, whatever timezone the build machine runs in.
+ */
+export function todayInBali(now: Date = new Date()): string {
+  return new Intl.DateTimeFormat("en-CA", { timeZone: "Asia/Makassar" }).format(now);
+}
+
+/**
+ * True once an event's last day has passed in Bali. Decided at build time:
+ * the site is static, so a post only flips to "event over" on the next deploy
+ * after `end` — any deploy does it, no edit to the post.
+ */
+export function isEventOver(event: { end: string } | undefined, today: string = todayInBali()): boolean {
+  return event !== undefined && event.end < today;
+}
+
+/** An event's dates in running text: "12–13 December 2026", «12–13 декабря 2026». */
+export function formatEventDates(event: { start: string; end: string }, locale: Locale): string {
+  const a = datePartsOf(event.start, locale);
+  const b = datePartsOf(event.end, locale);
+  if (event.start === event.end) return `${a.day} ${a.month} ${a.year}`;
+  if (a.month === b.month && a.year === b.year) return `${a.day}–${b.day} ${b.month} ${b.year}`;
+  if (a.year === b.year) return `${a.day} ${a.month} – ${b.day} ${b.month} ${b.year}`;
+  return `${a.day} ${a.month} ${a.year} – ${b.day} ${b.month} ${b.year}`;
+}
+
 /** The pieces of an ISO date, for layouts that set them separately (the hero date, the schedule). */
 export function datePartsOf(iso: string, locale: Locale): DateParts {
   const date = utcDate(iso);

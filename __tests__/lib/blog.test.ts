@@ -1,8 +1,8 @@
 import { describe, it, expect, vi, afterEach } from "vitest";
 import { existsSync, readdirSync } from "node:fs";
 import { join } from "node:path";
-import { getPost, getPosts, getPostSlugs, postPath, postStaticParams, NO_POSTS_SLUG, formatPostDate, formatPostNumber, datePartsOf } from "@/lib/blog";
-import { getActiveOffer } from "@/lib/content";
+import { getPost, getPosts, getPostSlugs, postPath, postStaticParams, NO_POSTS_SLUG, formatPostDate, formatPostNumber, datePartsOf, todayInBali, isEventOver, formatEventDates } from "@/lib/blog";
+import { getActiveOffer, getHomePageData } from "@/lib/content";
 import { headingId, lexMarkdown, soleImage, tableOfContents } from "@/lib/markdown";
 import { webpSize } from "@/lib/image-size";
 import { ALL_ROUTES } from "@/lib/image-manifest";
@@ -87,14 +87,16 @@ describe("published posts", () => {
     expect(facts(ru)).toEqual(facts(en));
   });
 
-  it("the Bali Coast Trail guide is live with its runner offer", () => {
+  it("the Bali Coast Trail guide stays live after the race, with the runner offer off", () => {
     for (const locale of LOCALES) {
       const post = getPost("bali-coast-trail", locale);
       expect(post.draft).toBe(false);
       expect(post.body).not.toMatch(/TO CONFIRM/);
+      // The offer ended with the race: nothing in the guide may still promise it.
+      expect(post.body).not.toMatch(/BCT2026/);
+      expect(JSON.stringify(post.distance)).not.toMatch(/BCT2026/);
     }
-    const offer = getActiveOffer("bali-coast-trail-runners");
-    expect(offer?.code).toBe("BCT2026");
+    expect(getActiveOffer("bali-coast-trail-runners")).toBeNull();
   });
 
   it("the Bali Coast Trail guide draws the four distances to their published climbs", () => {
@@ -112,7 +114,9 @@ describe("postCta", () => {
     const { postCta } = await import("@/lib/blog-meta");
     for (const locale of LOCALES) {
       const post = getPost("bali-coast-trail", locale);
-      const cta = postCta(post, getActiveOffer(post.offer));
+      // The race offer is switched off now; test the wiring with it as if live.
+      const offer = getHomePageData().offers.offers.find((o) => o.id === post.offer)!;
+      const cta = postCta(post, { ...offer, active: true });
       expect(cta).not.toBeNull();
       expect(cta!.href).toMatch(/^https:\/\/wa\.me\/\d+\?text=/);
       expect(decodeURIComponent(cta!.href)).toContain("BCT2026");
@@ -124,7 +128,10 @@ describe("postCta", () => {
     const { postCta } = await import("@/lib/blog-meta");
     const post = getPost("bali-coast-trail", "en");
     expect(postCta(post, null)).toBeNull();
-    expect(postCta({ ...post, cta: undefined }, getActiveOffer(post.offer))).toBeNull();
+    expect(getActiveOffer(post.offer)).toBeNull();
+    expect(postCta(post, getActiveOffer(post.offer))).toBeNull();
+    const offer = getHomePageData().offers.offers.find((o) => o.id === post.offer)!;
+    expect(postCta({ ...post, cta: undefined }, { ...offer, active: true })).toBeNull();
   });
 });
 
@@ -216,5 +223,28 @@ describe("datePartsOf", () => {
   it("gives the pieces of a date in each language, Russian months in the genitive", () => {
     expect(datePartsOf("2026-12-12", "en")).toEqual({ day: "12", weekday: "Saturday", month: "December", monthShort: "Dec", year: "2026" });
     expect(datePartsOf("2026-12-09", "ru")).toMatchObject({ day: "9", weekday: "Среда", month: "декабря", year: "2026" });
+  });
+});
+
+describe("event over", () => {
+  it("reads today on Bali's calendar, not the build machine's", () => {
+    // 16:30 UTC on the 13th is already 00:30 on the 14th in Bali.
+    expect(todayInBali(new Date("2026-12-13T16:30:00Z"))).toBe("2026-12-14");
+    expect(todayInBali(new Date("2026-12-13T15:59:00Z"))).toBe("2026-12-13");
+  });
+
+  it("flips only after the last day", () => {
+    const event = { start: "2026-12-12", end: "2026-12-13" };
+    expect(isEventOver(event, "2026-12-12")).toBe(false);
+    expect(isEventOver(event, "2026-12-13")).toBe(false);
+    expect(isEventOver(event, "2026-12-14")).toBe(true);
+    expect(isEventOver(undefined, "2030-01-01")).toBe(false);
+  });
+
+  it("formats the dates for running text", () => {
+    expect(formatEventDates({ start: "2026-12-12", end: "2026-12-13" }, "en")).toBe("12–13 December 2026");
+    expect(formatEventDates({ start: "2026-12-12", end: "2026-12-13" }, "ru")).toBe("12–13 декабря 2026");
+    expect(formatEventDates({ start: "2026-12-12", end: "2026-12-12" }, "en")).toBe("12 December 2026");
+    expect(formatEventDates({ start: "2026-11-30", end: "2026-12-02" }, "en")).toBe("30 November – 2 December 2026");
   });
 });

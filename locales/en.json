@@ -195,6 +195,8 @@
     "factsChecked": "Facts in this guide were checked against official sources on {date}. Details can change, so confirm on the organiser's site before you book.",
     "toc": "In this guide",
     "faq": "Questions people ask",
+    "eventOver": "Event over",
+    "eventOverNote": "This race took place on {dates}. We're keeping the guide up as a record of the 2026 edition: entry fees, schedule and rules may differ next time, so check the organiser's site.",
     "readPost": "Read the guide",
     "related": "From our blog",
     "allPosts": "All posts",

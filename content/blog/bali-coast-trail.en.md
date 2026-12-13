@@ -27,7 +27,7 @@ keyFacts:
     - label: "Start and finish"
       value: "Rest Area Candi Dasa, Candidasa, Karangasem (East Bali). All four distances."
     - label: "From our hotel"
-      value: "A 10-minute walk. Free race-day transfer with the runner offer."
+      value: "A 10-minute walk."
     - label: "Distances"
       value: "50K ultra, 30K, 15K and a 7K family-friendly run"
     - label: "Entry"
@@ -53,9 +53,6 @@ distance:
     - mode: walk
       label: "On foot"
       time: "10 min"
-    - mode: drive
-      label: "Transfer"
-      time: "free with BCT2026"
   mapLink:
     label: "Walking route in Google Maps"
     href: "https://www.google.com/maps/dir/?api=1&origin=-8.511626,115.575050&destination=Rest+Area+Candi+Dasa,+Karangasem,+Bali&travelmode=walking"
@@ -201,11 +198,11 @@ If you are flying in for the race, plan the race pack around your arrival. Colle
 
 The 50K starts at 04:00 and the 30K at 05:00. From Kuta or Seminyak, about two hours away by car, that means leaving in the middle of the night. Sleeping in Candidasa turns it into a 10-minute walk.
 
-Orlowsky Discovery Hotel is a **10-minute walk** from Rest Area Candi Dasa, so you can walk to the start line with your headlamp already on. If you book with the runner offer, you don't have to: on race days our free transfer takes you to the start and brings you back from the finish.
+Orlowsky Discovery Hotel is a **10-minute walk** from Rest Area Candi Dasa, so you can walk to the start line with your headlamp already on.
 
 [[distance]]
 
-**Early starts:** tell reception your start time when you check in. We'll have a breakfast box ready the night before and, with the runner offer, the car waiting for your 04:00 or 05:00 start.
+**Early starts:** tell reception your start time when you check in. We'll have a breakfast box ready the night before your 04:00 or 05:00 start.
 
 We have rooms, cottages and villas with private pools, a restaurant and bar facing the sea, open 07:00–22:00, and an oceanfront spa for the day after.
 
@@ -292,7 +289,7 @@ A foldable cup is mandatory for the 50K, 30K and 15K. The 7K list no longer incl
 
 The sea is the first stop. On a calm day, a slow float in warm water does tired legs a lot of good.
 
-Then the spa. It is open 09:00–21:00 in an open-air pavilion above the beach, and with the runner offer above, one 60-minute Balinese massage per registered runner is on us. Our picks from the [spa menu](/spa) for race weekend:
+Then the spa. It is open 09:00–21:00 in an open-air pavilion above the beach. Our picks from the [spa menu](/spa) for race weekend:
 
 - **Balinese massage, lymphatic drainage** (60 min): the gentlest of our Balinese massages. A good choice on race day itself, when your legs want easing rather than more work.
 - **Balinese massage, sports** (60 min): firmer, with the muscles worked using wooden sticks. Better a day or two after the race than the same afternoon.
@@ -317,4 +314,4 @@ The race site is still filling in, and a few details are missing or disagree bet
 - **Refunds:** the rules say no refunds "under any circumstances", but the race-cancellation section leaves refunds to the organiser after a disaster.
 - **Bib transfer:** the IDR 200,000 transfer fee is set, but the deadline has not been announced.
 
-We'll update this guide as the official pages fill in. For anything that affects your race, the [official site](https://balicoasttrail.com/) and the organiser's Instagram, [@balicoasttrail](https://www.instagram.com/balicoasttrail/), have the final word.
+These were the open questions on race weekend; the guide is no longer being updated. For anything that affects your race, the [official site](https://balicoasttrail.com/) and the organiser's Instagram, [@balicoasttrail](https://www.instagram.com/balicoasttrail/), have the final word.

@@ -680,7 +680,7 @@
         },
         "image": "/images/spa/spa-oceanfront-massage-candidasa.webp",
         "imageAlt": "Massage table with a bougainvillea flower in the hotel's open-air spa pavilion, looking out over the sand and sun loungers to the sea in Candidasa",
-        "active": true,
+        "active": false,
         "badge": {
           "en": "For race entrants",
           "ru": "Для участников забега"
