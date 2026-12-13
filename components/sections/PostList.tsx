@@ -1,7 +1,7 @@
 // Server Component: post cards for /blog and the "From our blog" blocks.
 import Image from "next/image";
 import { LocalizedLink } from "@/components/common/LocalizedLink";
-import { formatPostDate, type BlogStrings } from "@/lib/blog";
+import { formatPostDate, isEventOver, type BlogStrings } from "@/lib/blog";
 import type { BlogPostMeta } from "@/lib/types";
 
 interface PostListProps {
@@ -35,6 +35,12 @@ export function PostList({ posts, strings, titleLevel = "h2" }: PostListProps) {
                 sizes="(max-width: 768px) 100vw, 50vw"
                 className="object-cover motion-safe:transition-[scale] motion-safe:duration-300 motion-safe:group-hover:scale-[1.02]"
               />
+              {/* Decided at build time — see isEventOver. White on espresso is ~15:1. */}
+              {isEventOver(post.event) && (
+                <span className="absolute left-3 top-3 rounded-full bg-espresso/90 px-3 py-1 font-sans text-xs font-semibold uppercase tracking-wider text-white">
+                  {strings.blog.eventOver}
+                </span>
+              )}
             </div>
             <div className="flex flex-1 flex-col p-5 md:p-8">
               <p className="font-sans text-xs text-charcoal/70">

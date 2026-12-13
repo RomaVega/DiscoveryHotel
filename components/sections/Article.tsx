@@ -7,7 +7,7 @@ import { ArticleDistance } from "@/components/sections/ArticleDistance";
 import { ArticleOffer } from "@/components/sections/ArticleOffer";
 import { ArticleRaces } from "@/components/sections/ArticleRaces";
 import { ArticleSchedule } from "@/components/sections/ArticleSchedule";
-import { datePartsOf, formatPostDate, type BlogStrings } from "@/lib/blog";
+import { datePartsOf, formatEventDates, formatPostDate, isEventOver, type BlogStrings } from "@/lib/blog";
 import { lexMarkdown, tableOfContents } from "@/lib/markdown";
 import type { BlogEvent, BlogPost, Locale, Offer } from "@/lib/types";
 import { fill } from "@/lib/utils";
@@ -67,6 +67,8 @@ export function Article({ post, strings, offer }: ArticleProps) {
   const toc = tableOfContents(lexMarkdown(post.body));
   const published = formatPostDate(post.published, post.locale);
   const updated = post.updated !== post.published ? formatPostDate(post.updated, post.locale) : null;
+  // Build-time: the next deploy after the event's last day flips it.
+  const over = isEventOver(post.event);
 
   return (
     <article className="bg-sand pb-16 md:pb-24">
@@ -107,6 +109,11 @@ export function Article({ post, strings, offer }: ArticleProps) {
               {post.title}
             </h1>
             {post.event && <EventDate event={post.event} locale={post.locale} />}
+            {over && (
+              <p className="mt-6 inline-block rounded-full border border-white/70 px-4 py-1.5 font-sans text-xs font-semibold uppercase tracking-[0.15em] text-white sm:text-sm">
+                {s.eventOver}
+              </p>
+            )}
           </div>
         </div>
       </header>
@@ -118,6 +125,12 @@ export function Article({ post, strings, offer }: ArticleProps) {
           <p role="note" className="mb-8 rounded-md border border-charcoal/20 bg-parchment px-4 py-3 font-sans text-sm text-charcoal">
             <strong className="font-semibold">Draft.</strong> Visible on previews only. Set{" "}
             <code className="font-mono">draft: false</code> in the post to publish it.
+          </p>
+        )}
+        {over && post.event && (
+          <p role="note" className="mb-8 rounded-md border-l-4 border-deep-teal bg-ivory px-5 py-4 font-sans text-base leading-relaxed text-charcoal">
+            <strong className="font-semibold">{s.eventOver}.</strong>{" "}
+            {fill(s.eventOverNote, { dates: formatEventDates(post.event, post.locale) })}
           </p>
         )}
         <p className="font-serif text-2xl leading-snug text-pretty text-charcoal md:text-[1.75rem]">{post.excerpt}</p>
