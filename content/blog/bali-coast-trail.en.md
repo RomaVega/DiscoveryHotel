@@ -4,8 +4,8 @@ metaTitle: "Bali Coast Trail 2026: Race Guide & Where to Stay | Orlowsky Discove
 description: "Dates, distances, start times, entry fees and the weekend schedule for the Bali Coast Trail, 12–13 December 2026 in Candidasa, plus where to stay near the start."
 excerpt: "Race weekend in Candidasa, explained: the four distances and who each one suits, the schedule, getting here, December trail conditions, and staying a 10-minute walk from the start line."
 published: "2026-10-22"
-updated: "2026-12-12"
-factsChecked: "2026-12-12"
+updated: "2026-12-13"
+factsChecked: "2026-12-13"
 author: "the Orlowsky Discovery team in Candidasa"
 hero:
   src: /images/blog/blog-bali-coast-trail-temple-gate-agung.webp
@@ -33,9 +33,9 @@ keyFacts:
     - label: "Entry"
       value: "IDR 490,000–990,000 at the local rate, IDR 590,000–1,090,000 at the foreigner rate"
     - label: "Registration"
-      value: "Online. No refunds; bibs can be transferred for a fee."
+      value: "Closed. No refunds; bibs can be transferred for a fee."
   links:
-    - label: "Register"
+    - label: "Runner login"
       href: "https://app.balitrailrunning.com/"
     - label: "Official site"
       href: "https://balicoasttrail.com/"
@@ -308,7 +308,7 @@ Supporters get a good weekend out of it too. The long races fill most of Saturda
 
 ## Before you book: what to double-check
 
-The race site is still filling in, and a few details are missing or disagree between pages. As of 12 December 2026:
+The race site is still filling in, and a few details are missing or disagree between pages. As of 13 December 2026:
 
 - **7K start time:** 05:30 on the 7K and home pages, 06:00 on the schedule (whose 09:00 cut-off is counted from 06:00).
 - **50K drop bag:** the drop bag and medical support at km 27 are no longer on the 50K page.
